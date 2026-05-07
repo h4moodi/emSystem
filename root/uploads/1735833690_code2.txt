@@ -1,0 +1,528 @@
+connect.php : 
+<?php
+
+$host = "localhost";
+$user = "root";
+$pass = "usbw";
+$database_in_use = "cems";
+
+$mysqli = new mysqli($host, $user, $pass, $database_in_use);
+
+//echo $mysqli->host_info . "\n";
+
+?>
+
+index.php :
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register & Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,rgb(164, 124, 51), #F1E0C5 );
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 400px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+        }
+
+        .tab-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .tab-button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .tab-button.active {
+            background-color:rgb(129, 71, 0);
+            color: white;
+            border-radius: 5px;
+        }
+
+        form {
+            display: none;
+        }
+
+        form.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input, .form-group select {
+            width: 95%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background: rgb(129, 71, 0);
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background:rgb(194, 180, 162) ;
+        }
+    </style>
+</head>
+<body>
+
+<?php 
+
+include "connect.php";
+
+?>
+
+<div class="container">
+    <div class="tab-buttons">
+        <button class="tab-button active" onclick="switchTab('register')">Register</button>
+        <button class="tab-button" onclick="switchTab('login')">Login</button>
+    </div>
+
+    <form id="register" class="active" action="register.php" method="POST">
+        <div class="form-group">
+            <label for="user-type">I am an:</label>
+            <select id="user-type" name="user_type" required>
+                <option value="attendee">Attendee</option>
+                <option value="organizer">Organizer</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname" required>
+        </div>
+        <div class="form-group">
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+
+    <form id="login" action="login.php" method="POST">
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+
+<script>
+    function switchTab(tab) {
+        const tabs = document.querySelectorAll('.tab-button');
+        const forms = document.querySelectorAll('form');
+
+        tabs.forEach(button => button.classList.remove('active'));
+        forms.forEach(form => form.classList.remove('active'));
+
+        document.querySelector(`.tab-button[onclick="switchTab('${tab}')"]`).classList.add('active');
+        document.getElementById(tab).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
+
+
+login.php : 
+
+<?php
+session_start();
+
+// Include database connection
+include 'connect.php';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $email = trim($_POST['email']);
+    $password = trim($_POST['password']);
+
+    if (empty($email) || empty($password)) {
+        echo "Please fill in all fields.";
+        exit;
+    }
+
+    // Query to fetch user information, including userId
+    $query = "SELECT userId, firstname, lastname, userType, password FROM users WHERE email = ?";
+    if ($stmt = $mysqli->prepare($query)) {
+        $stmt->bind_param("s", $email);
+        $stmt->execute();
+        $stmt->bind_result($userId, $firstname, $lastname, $userType, $hashedPassword);
+
+        if ($stmt->fetch()) {
+            if (password_verify($password, $hashedPassword)) {
+                // Set session variables
+                $_SESSION['userId'] = $userId;
+                $_SESSION['firstname'] = $firstname;
+                $_SESSION['lastname'] = $lastname;
+                $_SESSION['userType'] = $userType;
+
+                // Redirect based on user type
+                if ($userType === 'orgz') {
+                    //var_dump($_SESSION);
+                    header("Location: organizer.php");
+                    exit;
+                } elseif ($userType === 'attd') {
+                    header("Location: attendee_dashboard.php");
+                    exit;
+                } else {
+                    echo "Invalid user type.";
+                }
+            } else {
+                echo "Invalid email or password.";
+            }
+        } else {
+            echo "Invalid email or password.";
+        }
+        $stmt->close();
+    } else {
+        echo "Error preparing the query.";
+    }
+    $mysqli->close();
+} else {
+    echo "Invalid request method.";
+}
+?>
+
+
+organizer.php : 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizer Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+
+        .form-section {
+            flex: 1;
+            max-width: 30%;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .form-section h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="date"],
+        .form-group select,
+        .form-group input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .form-group button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background-color: #5cb85c;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .form-group button:hover {
+            background-color: #4cae4c;
+        }
+
+        .event-list {
+            flex: 2;
+            max-width: 65%;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .event-list h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .event-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+
+        .event-card h3 {
+            margin: 0;
+            color: #444;
+        }
+
+        .event-card p {
+            margin: 5px 0 0;
+            color: #666;
+        }
+
+        .event-card button {
+            background-color: #d9534f;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .event-card button:hover {
+            background-color: #c9302c;
+        }
+    </style>
+    <?php 
+        session_start();
+        //var_dump($_SESSION);
+    ?>
+</head>
+<body>
+    <div class="container">
+        <!-- Form Section -->
+        <div class="form-section">
+            <h2>Create Event</h2>
+            <form action="createEvent.php" method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="event-name">Event Name</label>
+                    <input type="text" id="event-name" name="event_name" required>
+                </div>
+                <div class="form-group">
+                    <label for="event-date">Event Date</label>
+                    <input type="date" id="event-date" name="event_date" required>
+                </div>
+                <div class="form-group">
+                    <label for="event-location">Event Location</label>
+                    <input type="text" id="event-location" name="event_location" required>
+                </div>
+                <div class="form-group">
+                    <label for="event-type">Event Type</label>
+                    <select id="event-type" name="event_type" required>
+                        <option value="">-- Select Event Type --</option>
+                        <option value="Conference">Conference</option>
+                        <option value="Workshop">Workshop</option>
+                        <option value="Seminar">Seminar</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="event-files">Upload Files</label>
+                    <input type="file" id="event-files" name="event_files[]" multiple>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Create Event</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Event List Section -->
+        <div class="event-list">
+            <h2>Your Events</h2>
+            <!-- Sample Event Cards (to be replaced dynamically with PHP) -->
+            <div class="event-card">
+                <div>
+                    <h3>Event 1</h3>
+                    <p>Details about Event 1</p>
+                </div>
+                <button>Edit</button>
+            </div>
+            <div class="event-card">
+                <div>
+                    <h3>Event 2</h3>
+                    <p>Details about Event 2</p>
+                </div>
+                <button>Edit</button>
+            </div>
+            <div class="event-card">
+                <div>
+                    <h3>Event 3</h3>
+                    <p>Details about Event 3</p>
+                </div>
+                <button>Edit</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+createEvent.php : 
+
+<?php
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+
+session_start();
+var_dump($_SESSION);
+
+if (!isset($_SESSION['userId'])) {
+    die("You must be logged in to create an event.");
+}
+
+$userId = $_SESSION['userId'];
+
+$host = "localhost";
+$user = "root";
+$pass = "usbw";
+$database_in_use = "cems";
+
+$conn = new mysqli($host, $user, $pass, $database_in_use);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $eventName = $_POST['event_name'] ?? '';
+    $eventDate = $_POST['event_date'] ?? '';
+    $eventLocation = $_POST['event_location'] ?? '';
+    $eventType = $_POST['event_type'] ?? '';
+
+    if (empty($eventName) || empty($eventDate) || empty($eventLocation) || empty($eventType)) {
+        die("All required fields must be filled out!");
+    }
+
+    // Insert the main event record into the events table
+    $stmt = $conn->prepare("INSERT INTO events (organizerId, name, date, location, type) VALUES (?, ?, ?, ?, ?)");
+    if (!$stmt) {
+        die("Statement preparation failed: " . $conn->error);
+    }
+
+    $stmt->bind_param("issss", $userId, $eventName, $eventDate, $eventLocation, $eventType);
+
+    if ($stmt->execute()) {
+        $eventId = $stmt->insert_id; // Get the ID of the inserted event
+        echo "Event created successfully!";
+    } else {
+        die("Failed to create the event: " . $stmt->error);
+    }
+
+    $stmt->close();
+
+    // Handle file uploads and insert file paths into the event_files table
+    $uploadDir = 'uploads/';
+    if (!is_dir($uploadDir)) {
+        mkdir($uploadDir, 0777, true);
+    }
+
+    if (isset($_FILES['event_files'])) {
+        foreach ($_FILES['event_files']['tmp_name'] as $key => $tmpName) {
+            if ($_FILES['event_files']['error'][$key] === UPLOAD_ERR_OK) {
+                $fileName = basename($_FILES['event_files']['name'][$key]);
+                $targetFilePath = $uploadDir . time() . '_' . $fileName;
+
+                if (move_uploaded_file($tmpName, $targetFilePath)) {
+                    // Insert each file path into the event_files table
+                    $stmtFile = $conn->prepare("INSERT INTO event_files (eventId, filePath) VALUES (?, ?)");
+                    if (!$stmtFile) {
+                        die("File statement preparation failed: " . $conn->error);
+                    }
+
+                    $stmtFile->bind_param("is", $eventId, $targetFilePath);
+
+                    if (!$stmtFile->execute()) {
+                        echo "Failed to insert file path: " . $stmtFile->error;
+                    }
+
+                    $stmtFile->close();
+                } else {
+                    echo "Error uploading file: " . $fileName;
+                }
+            }
+        }
+    }
+
+    header("Location: organizer.php");
+    exit;
+}
+
+$conn->close();
+?>

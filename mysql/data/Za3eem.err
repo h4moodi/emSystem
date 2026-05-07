@@ -1,0 +1,1496 @@
+2024-12-30T17:11:51.921973Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2024-12-30T17:11:51.922464Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2024-12-30T17:11:51.923081Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2024-12-30T17:11:51.923100Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 4032 ...
+2024-12-30T17:11:51.923959Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2024-12-30T17:11:51.949057Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2024-12-30T17:11:51.949544Z 0 [Note] InnoDB: Uses event mutexes
+2024-12-30T17:11:51.949792Z 0 [Note] InnoDB: Memory barrier is not used
+2024-12-30T17:11:51.950075Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2024-12-30T17:11:51.950734Z 0 [Note] InnoDB: Number of pools: 1
+2024-12-30T17:11:51.951112Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2024-12-30T17:11:51.954262Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2024-12-30T17:11:51.960808Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2024-12-30T17:11:51.992295Z 0 [Note] InnoDB: The first innodb_system data file 'ibdata1' did not exist. A new tablespace will be created!
+2024-12-30T17:11:51.993452Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibdata1' size to 10 MB. Physically writing the file full; Please wait ...
+2024-12-30T17:11:52.261911Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibdata1' size is now 10 MB.
+2024-12-30T17:11:52.270980Z 0 [Note] InnoDB: Setting log file D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_logfile101 size to 5 MB
+2024-12-30T17:11:52.445422Z 0 [Note] InnoDB: Setting log file D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_logfile1 size to 5 MB
+2024-12-30T17:11:53.012102Z 0 [Note] InnoDB: Renaming log file D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_logfile101 to D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_logfile0
+2024-12-30T17:11:53.013585Z 0 [Warning] InnoDB: New log files created, LSN=45790
+2024-12-30T17:11:53.013971Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2024-12-30T17:11:53.014553Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2024-12-30T17:11:53.287060Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2024-12-30T17:11:53.289722Z 0 [Note] InnoDB: Doublewrite buffer not found: creating new
+2024-12-30T17:11:53.903539Z 0 [Note] InnoDB: Doublewrite buffer created
+2024-12-30T17:11:54.837305Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2024-12-30T17:11:54.837785Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2024-12-30T17:11:54.869452Z 0 [Warning] InnoDB: Creating foreign key constraint system tables.
+2024-12-30T17:11:54.994946Z 0 [Note] InnoDB: Foreign key constraint system tables created
+2024-12-30T17:11:54.995357Z 0 [Note] InnoDB: Creating tablespace and datafile system tables.
+2024-12-30T17:11:55.053533Z 0 [Note] InnoDB: Tablespace and datafile system tables created.
+2024-12-30T17:11:55.053994Z 0 [Note] InnoDB: Creating sys_virtual system tables.
+2024-12-30T17:11:55.128251Z 0 [Note] InnoDB: sys_virtual table created
+2024-12-30T17:11:55.128820Z 0 [Note] InnoDB: Waiting for purge to start
+2024-12-30T17:11:55.183404Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 0
+2024-12-30T17:11:55.186256Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2024-12-30T17:11:55.189019Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2024-12-30T17:11:55.190225Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2024-12-30T17:11:55.192730Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2024-12-30T17:11:55.193283Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2024-12-30T17:11:55.193765Z 0 [Warning] 
+2024-12-30T17:11:55.193917Z 0 [Warning] 
+2024-12-30T17:11:55.195537Z 0 [Warning] CA certificate ca.pem is self signed.
+2024-12-30T17:11:55.195979Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2024-12-30T17:11:55.196668Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2024-12-30T17:11:55.197170Z 0 [Note] IPv6 is available.
+2024-12-30T17:11:55.197409Z 0 [Note]   - '::' resolves to '::';
+2024-12-30T17:11:55.197713Z 0 [Note] Server socket created on IP: '::'.
+2024-12-30T17:11:55.198545Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2024-12-30T17:11:55.204314Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2024-12-30T17:11:55.204732Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2024-12-30T17:11:55.205109Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2024-12-30T17:11:55.205471Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2024-12-30T17:11:55.205887Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2024-12-30T17:11:55.208477Z 0 [Warning] System table 'servers' is expected to be transactional.
+2024-12-30T17:11:55.209719Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-30T17:11:55.211055Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-30T17:11:55.212237Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-30T17:11:55.213353Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2024-12-30T17:11:55.214000Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-30T17:11:55.215201Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-30T17:11:55.216482Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2024-12-30T17:11:55.217068Z 0 [Note] Failed to start slave threads for channel ''
+2024-12-30T17:11:55.217864Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2024-12-30T17:11:55.219067Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2024-12-30T17:11:55.220340Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2024-12-30T17:11:55.222014Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.222975Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.225529Z 0 [ERROR] 
+2024-12-30T17:11:55.226164Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2024-12-30T17:11:55.227956Z 0 [ERROR] 
+2024-12-30T17:11:55.228302Z 0 [ERROR] 
+2024-12-30T17:11:55.228613Z 0 [ERROR] 
+2024-12-30T17:11:55.228927Z 0 [ERROR] 
+2024-12-30T17:11:55.229245Z 0 [ERROR] 
+2024-12-30T17:11:55.229750Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.230984Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.232303Z 0 [ERROR] 
+2024-12-30T17:11:55.232633Z 0 [ERROR] 
+2024-12-30T17:11:55.232957Z 0 [ERROR] 
+2024-12-30T17:11:55.233566Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.234542Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.236009Z 0 [ERROR] 
+2024-12-30T17:11:55.236357Z 0 [ERROR] 
+2024-12-30T17:11:55.236654Z 0 [ERROR] 
+2024-12-30T17:11:55.236946Z 0 [ERROR] 
+2024-12-30T17:11:55.237239Z 0 [ERROR] 
+2024-12-30T17:11:55.237540Z 0 [ERROR] 
+2024-12-30T17:11:55.237834Z 0 [ERROR] 
+2024-12-30T17:11:55.238127Z 0 [ERROR] 
+2024-12-30T17:11:55.238425Z 0 [ERROR] 
+2024-12-30T17:11:55.238724Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.239515Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-30T17:11:55.241296Z 0 [ERROR] 
+2024-12-30T17:11:55.241593Z 0 [ERROR] 
+2024-12-30T17:11:55.241889Z 0 [ERROR] 
+2024-12-30T17:11:55.242179Z 0 [ERROR] 
+2024-12-30T17:11:55.242503Z 0 [ERROR] 
+2024-12-30T17:11:55.242797Z 0 [ERROR] 
+2024-12-30T17:11:55.243086Z 0 [ERROR] 
+2024-12-30T17:11:55.243382Z 0 [ERROR] 
+2024-12-30T17:11:55.243671Z 0 [ERROR] 
+2024-12-30T17:11:55.243966Z 0 [ERROR] 
+2024-12-30T17:11:55.244256Z 0 [ERROR] 
+2024-12-30T17:11:55.244550Z 0 [ERROR] 
+2024-12-30T17:11:55.244845Z 0 [ERROR] 
+2024-12-30T17:11:55.245137Z 0 [ERROR] 
+2024-12-30T17:11:55.245431Z 0 [ERROR] 
+2024-12-30T17:11:55.245725Z 0 [ERROR] 
+2024-12-30T17:11:55.246016Z 0 [ERROR] 
+2024-12-30T17:11:55.246304Z 0 [ERROR] 
+2024-12-30T17:11:55.246627Z 0 [ERROR] 
+2024-12-30T17:11:55.246915Z 0 [ERROR] 
+2024-12-30T17:11:55.247215Z 0 [ERROR] 
+2024-12-30T17:11:55.247535Z 0 [ERROR] 
+2024-12-30T17:11:55.247830Z 0 [ERROR] 
+2024-12-30T17:11:55.248117Z 0 [ERROR] 
+2024-12-30T17:11:55.248408Z 0 [ERROR] 
+2024-12-30T17:11:55.248701Z 0 [ERROR] 
+2024-12-30T17:11:55.249069Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2024-12-30T17:11:55.249673Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2024-12-30T17:11:55.250699Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2024-12-30T17:11:55.251362Z 0 [Note] 
+2024-12-30T17:55:11.515308Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 382116ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2024-12-30T18:31:08.005827Z 58 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-30T18:31:08.008077Z 58 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-30T18:31:08.008566Z 58 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2024-12-30T19:21:53.570976Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-30T19:21:53.571390Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2024-12-30T19:23:00.215021Z 262 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-30T19:23:00.215394Z 262 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2024-12-30T19:24:47.925495Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-30T19:24:47.926110Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2024-12-30T19:41:35.222757Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-30T19:41:35.223153Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2024-12-31T11:23:56.344110Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2024-12-31T11:23:56.344220Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2024-12-31T11:23:56.344577Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2024-12-31T11:23:56.344597Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 7408 ...
+2024-12-31T11:23:56.389754Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2024-12-31T11:23:56.543309Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2024-12-31T11:23:56.543695Z 0 [Note] InnoDB: Uses event mutexes
+2024-12-31T11:23:56.543933Z 0 [Note] InnoDB: Memory barrier is not used
+2024-12-31T11:23:56.544237Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2024-12-31T11:23:56.544899Z 0 [Note] InnoDB: Number of pools: 1
+2024-12-31T11:23:56.545273Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2024-12-31T11:23:56.547538Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2024-12-31T11:23:56.553126Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2024-12-31T11:23:56.717456Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2024-12-31T11:23:56.718876Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1222515
+2024-12-31T11:23:56.719256Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1222524
+2024-12-31T11:23:56.719663Z 0 [Note] InnoDB: Database was not shutdown normally!
+2024-12-31T11:23:56.719972Z 0 [Note] InnoDB: Starting crash recovery.
+2024-12-31T11:23:57.040899Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2024-12-31T11:23:57.041350Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2024-12-31T11:23:57.042026Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2024-12-31T11:23:57.263267Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2024-12-31T11:23:57.267118Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2024-12-31T11:23:57.267710Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2024-12-31T11:23:57.268584Z 0 [Note] InnoDB: Waiting for purge to start
+2024-12-31T11:23:57.326192Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1222524
+2024-12-31T11:23:57.326945Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2024-12-31T11:23:57.326954Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2024-12-31T11:23:57.327778Z 0 [ERROR] InnoDB: Cannot open 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2024-12-31T11:23:57.384609Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2024-12-31T11:23:57.408678Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2024-12-31T11:23:57.431059Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2024-12-31T11:23:57.431632Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2024-12-31T11:23:57.432118Z 0 [Warning] 
+2024-12-31T11:23:57.432282Z 0 [Warning] 
+2024-12-31T11:23:57.496086Z 0 [Warning] CA certificate ca.pem is self signed.
+2024-12-31T11:23:57.504662Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2024-12-31T11:23:57.508507Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2024-12-31T11:23:57.509124Z 0 [Note] IPv6 is available.
+2024-12-31T11:23:57.509357Z 0 [Note]   - '::' resolves to '::';
+2024-12-31T11:23:57.509653Z 0 [Note] Server socket created on IP: '::'.
+2024-12-31T11:23:57.510585Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2024-12-31T11:23:57.881900Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2024-12-31T11:23:57.882326Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2024-12-31T11:23:57.882718Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2024-12-31T11:23:57.883089Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2024-12-31T11:23:57.883520Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2024-12-31T11:23:57.952772Z 0 [Warning] System table 'servers' is expected to be transactional.
+2024-12-31T11:23:58.017662Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-31T11:23:58.048126Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-31T11:23:58.049374Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-31T11:23:58.050472Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2024-12-31T11:23:58.082168Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-31T11:23:58.083444Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2024-12-31T11:23:58.084574Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2024-12-31T11:23:58.085130Z 0 [Note] Failed to start slave threads for channel ''
+2024-12-31T11:23:58.105042Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2024-12-31T11:23:58.108377Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2024-12-31T11:23:58.123404Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2024-12-31T11:23:58.132765Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.135130Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.174045Z 0 [ERROR] 
+2024-12-31T11:23:58.180213Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2024-12-31T11:23:58.189730Z 0 [ERROR] 
+2024-12-31T11:23:58.192144Z 0 [ERROR] 
+2024-12-31T11:23:58.194498Z 0 [ERROR] 
+2024-12-31T11:23:58.196661Z 0 [ERROR] 
+2024-12-31T11:23:58.198808Z 0 [ERROR] 
+2024-12-31T11:23:58.211879Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.214652Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.654799Z 0 [ERROR] 
+2024-12-31T11:23:58.657144Z 0 [ERROR] 
+2024-12-31T11:23:58.687154Z 0 [ERROR] 
+2024-12-31T11:23:58.699204Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.701923Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.708314Z 0 [ERROR] 
+2024-12-31T11:23:58.708638Z 0 [ERROR] 
+2024-12-31T11:23:58.708977Z 0 [ERROR] 
+2024-12-31T11:23:58.709320Z 0 [ERROR] 
+2024-12-31T11:23:58.709793Z 0 [ERROR] 
+2024-12-31T11:23:58.710101Z 0 [ERROR] 
+2024-12-31T11:23:58.710410Z 0 [ERROR] 
+2024-12-31T11:23:58.710708Z 0 [ERROR] 
+2024-12-31T11:23:58.711016Z 0 [ERROR] 
+2024-12-31T11:23:58.729433Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.750506Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2024-12-31T11:23:58.767958Z 0 [ERROR] 
+2024-12-31T11:23:58.768291Z 0 [ERROR] 
+2024-12-31T11:23:58.768595Z 0 [ERROR] 
+2024-12-31T11:23:58.768895Z 0 [ERROR] 
+2024-12-31T11:23:58.769221Z 0 [ERROR] 
+2024-12-31T11:23:58.769515Z 0 [ERROR] 
+2024-12-31T11:23:58.769805Z 0 [ERROR] 
+2024-12-31T11:23:58.770106Z 0 [ERROR] 
+2024-12-31T11:23:58.770400Z 0 [ERROR] 
+2024-12-31T11:23:58.770697Z 0 [ERROR] 
+2024-12-31T11:23:58.771052Z 0 [ERROR] 
+2024-12-31T11:23:58.771355Z 0 [ERROR] 
+2024-12-31T11:23:58.771659Z 0 [ERROR] 
+2024-12-31T11:23:58.771960Z 0 [ERROR] 
+2024-12-31T11:23:58.772261Z 0 [ERROR] 
+2024-12-31T11:23:58.772554Z 0 [ERROR] 
+2024-12-31T11:23:58.772935Z 0 [ERROR] 
+2024-12-31T11:23:58.773331Z 0 [ERROR] 
+2024-12-31T11:23:58.773629Z 0 [ERROR] 
+2024-12-31T11:23:58.773931Z 0 [ERROR] 
+2024-12-31T11:23:58.774247Z 0 [ERROR] 
+2024-12-31T11:23:58.774559Z 0 [ERROR] 
+2024-12-31T11:23:58.774855Z 0 [ERROR] 
+2024-12-31T11:23:58.775161Z 0 [ERROR] 
+2024-12-31T11:23:58.775459Z 0 [ERROR] 
+2024-12-31T11:23:58.775764Z 0 [ERROR] 
+2024-12-31T11:23:58.776267Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2024-12-31T11:23:58.776944Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2024-12-31T11:23:58.850962Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2024-12-31T11:23:58.852017Z 0 [Note] 
+2024-12-31T11:25:22.673787Z 3 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-31T11:25:22.674164Z 3 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2024-12-31T11:26:24.393844Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-31T11:26:24.394320Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2024-12-31T11:37:37.681607Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2024-12-31T11:37:37.682018Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T11:52:00.712342Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2025-01-02T11:52:00.712756Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2025-01-02T11:52:00.713153Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2025-01-02T11:52:00.713189Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 12408 ...
+2025-01-02T11:52:00.759096Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2025-01-02T11:52:00.845110Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2025-01-02T11:52:00.845505Z 0 [Note] InnoDB: Uses event mutexes
+2025-01-02T11:52:00.845747Z 0 [Note] InnoDB: Memory barrier is not used
+2025-01-02T11:52:00.846055Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2025-01-02T11:52:00.846718Z 0 [Note] InnoDB: Number of pools: 1
+2025-01-02T11:52:00.847086Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2025-01-02T11:52:00.849186Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2025-01-02T11:52:00.854155Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-01-02T11:52:01.075384Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2025-01-02T11:52:01.076720Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1226411
+2025-01-02T11:52:01.077128Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1226420
+2025-01-02T11:52:01.077523Z 0 [Note] InnoDB: Database was not shutdown normally!
+2025-01-02T11:52:01.077828Z 0 [Note] InnoDB: Starting crash recovery.
+2025-01-02T11:52:01.457730Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-02T11:52:01.458106Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2025-01-02T11:52:01.458730Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2025-01-02T11:52:01.698750Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2025-01-02T11:52:01.702369Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2025-01-02T11:52:01.702945Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2025-01-02T11:52:01.703774Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-02T11:52:01.769947Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1226420
+2025-01-02T11:52:01.770755Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2025-01-02T11:52:01.770874Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-02T11:52:01.771838Z 0 [ERROR] InnoDB: Cannot open 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2025-01-02T11:52:01.826848Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2025-01-02T11:52:01.852501Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-01-02T11:52:01.940609Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2025-01-02T11:52:01.941247Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2025-01-02T11:52:01.941763Z 0 [Warning] 
+2025-01-02T11:52:01.941920Z 0 [Warning] 
+2025-01-02T11:52:02.094262Z 0 [Warning] CA certificate ca.pem is self signed.
+2025-01-02T11:52:02.115284Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2025-01-02T11:52:02.148470Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2025-01-02T11:52:02.149024Z 0 [Note] IPv6 is available.
+2025-01-02T11:52:02.149245Z 0 [Note]   - '::' resolves to '::';
+2025-01-02T11:52:02.149524Z 0 [Note] Server socket created on IP: '::'.
+2025-01-02T11:52:02.150425Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2025-01-02T11:52:02.541127Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2025-01-02T11:52:02.541546Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2025-01-02T11:52:02.541960Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2025-01-02T11:52:02.542320Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2025-01-02T11:52:02.542737Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2025-01-02T11:52:02.613428Z 0 [Warning] System table 'servers' is expected to be transactional.
+2025-01-02T11:52:02.637038Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T11:52:02.640010Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T11:52:02.641285Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T11:52:02.642430Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2025-01-02T11:52:02.645198Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T11:52:02.646500Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T11:52:02.647604Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2025-01-02T11:52:02.648133Z 0 [Note] Failed to start slave threads for channel ''
+2025-01-02T11:52:02.681937Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T11:52:02.700217Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T11:52:02.702852Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T11:52:02.853909Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:02.859172Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:02.893332Z 0 [ERROR] 
+2025-01-02T11:52:02.897849Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2025-01-02T11:52:02.904868Z 0 [ERROR] 
+2025-01-02T11:52:02.906619Z 0 [ERROR] 
+2025-01-02T11:52:02.908533Z 0 [ERROR] 
+2025-01-02T11:52:02.929182Z 0 [ERROR] 
+2025-01-02T11:52:02.931843Z 0 [ERROR] 
+2025-01-02T11:52:02.955460Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:02.957841Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:02.994881Z 0 [ERROR] 
+2025-01-02T11:52:03.010330Z 0 [ERROR] 
+2025-01-02T11:52:03.039500Z 0 [ERROR] 
+2025-01-02T11:52:03.060478Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:03.062739Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:03.068389Z 0 [ERROR] 
+2025-01-02T11:52:03.068807Z 0 [ERROR] 
+2025-01-02T11:52:03.069186Z 0 [ERROR] 
+2025-01-02T11:52:03.069486Z 0 [ERROR] 
+2025-01-02T11:52:03.069798Z 0 [ERROR] 
+2025-01-02T11:52:03.070117Z 0 [ERROR] 
+2025-01-02T11:52:03.070414Z 0 [ERROR] 
+2025-01-02T11:52:03.070769Z 0 [ERROR] 
+2025-01-02T11:52:03.071107Z 0 [ERROR] 
+2025-01-02T11:52:03.073368Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:03.075883Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T11:52:03.085825Z 0 [ERROR] 
+2025-01-02T11:52:03.086169Z 0 [ERROR] 
+2025-01-02T11:52:03.086508Z 0 [ERROR] 
+2025-01-02T11:52:03.086876Z 0 [ERROR] 
+2025-01-02T11:52:03.087264Z 0 [ERROR] 
+2025-01-02T11:52:03.087606Z 0 [ERROR] 
+2025-01-02T11:52:03.087925Z 0 [ERROR] 
+2025-01-02T11:52:03.088257Z 0 [ERROR] 
+2025-01-02T11:52:03.088585Z 0 [ERROR] 
+2025-01-02T11:52:03.088917Z 0 [ERROR] 
+2025-01-02T11:52:03.089254Z 0 [ERROR] 
+2025-01-02T11:52:03.089593Z 0 [ERROR] 
+2025-01-02T11:52:03.089937Z 0 [ERROR] 
+2025-01-02T11:52:03.090274Z 0 [ERROR] 
+2025-01-02T11:52:03.090607Z 0 [ERROR] 
+2025-01-02T11:52:03.090989Z 0 [ERROR] 
+2025-01-02T11:52:03.091324Z 0 [ERROR] 
+2025-01-02T11:52:03.091657Z 0 [ERROR] 
+2025-01-02T11:52:03.091997Z 0 [ERROR] 
+2025-01-02T11:52:03.092329Z 0 [ERROR] 
+2025-01-02T11:52:03.092659Z 0 [ERROR] 
+2025-01-02T11:52:03.093015Z 0 [ERROR] 
+2025-01-02T11:52:03.093343Z 0 [ERROR] 
+2025-01-02T11:52:03.093678Z 0 [ERROR] 
+2025-01-02T11:52:03.094011Z 0 [ERROR] 
+2025-01-02T11:52:03.094322Z 0 [ERROR] 
+2025-01-02T11:52:03.094739Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2025-01-02T11:52:03.095359Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2025-01-02T11:52:03.133803Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2025-01-02T11:52:03.134538Z 0 [Note] 
+2025-01-02T11:52:37.867858Z 19 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T11:52:37.868239Z 19 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T12:31:20.863866Z 48 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T12:31:20.866074Z 48 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T12:31:20.866433Z 48 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T12:38:34.942275Z 83 [Note] 
+2025-01-02T12:41:53.041115Z 87 [Note] 
+2025-01-02T13:04:06.250196Z 102 [Note] 
+2025-01-02T13:06:00.168343Z 104 [Note] 
+2025-01-02T13:07:51.069287Z 111 [Note] 
+2025-01-02T13:08:08.504094Z 113 [Note] 
+2025-01-02T13:08:28.024666Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:08:28.025048Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T13:18:16.552149Z 130 [Note] 
+2025-01-02T13:21:13.609516Z 154 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:21:13.611387Z 154 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:21:13.611791Z 154 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_files` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T13:24:01.563368Z 177 [Note] 
+2025-01-02T13:37:26.558336Z 212 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:37:26.558847Z 212 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:37:26.674516Z 212 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:37:26.674976Z 212 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T13:37:26.676917Z 212 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:37:26.677302Z 212 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T13:37:36.120038Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:37:36.120411Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T13:39:38.123272Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:39:38.123675Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T13:39:38.182953Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:39:38.183354Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T13:39:48.298127Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T13:39:48.298559Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T13:52:56.715956Z 250 [Note] 
+2025-01-02T13:59:58.237326Z 261 [Note] 
+2025-01-02T14:40:28.765070Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T14:40:28.765515Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T14:50:23.623676Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T14:50:23.624136Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T14:50:45.003959Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T14:50:45.004356Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T14:51:04.020203Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T14:51:04.020580Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T15:13:36.979764Z 515 [Note] 
+2025-01-02T15:13:49.009520Z 516 [Note] Unknown error 1049
+2025-01-02T15:13:53.795818Z 520 [Note] Unknown error 1049
+2025-01-02T15:19:01.145006Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T15:19:01.145399Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T15:20:06.712704Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T15:20:06.713113Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T15:31:21.974444Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T15:31:21.974829Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T15:31:22.419557Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T15:31:22.419979Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T15:31:32.852802Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T15:31:32.853225Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T15:31:42.854081Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T15:31:42.854608Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:01:26.565393Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:01:26.565853Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:12:04.743766Z 595 [Note] 
+2025-01-02T16:12:14.494814Z 598 [Note] 
+2025-01-02T16:23:18.678538Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2025-01-02T16:23:18.678603Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2025-01-02T16:23:18.679021Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2025-01-02T16:23:18.679047Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 14708 ...
+2025-01-02T16:23:18.679662Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2025-01-02T16:23:18.687653Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2025-01-02T16:23:18.688098Z 0 [Note] InnoDB: Uses event mutexes
+2025-01-02T16:23:18.688342Z 0 [Note] InnoDB: Memory barrier is not used
+2025-01-02T16:23:18.688616Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2025-01-02T16:23:18.689151Z 0 [Note] InnoDB: Number of pools: 1
+2025-01-02T16:23:18.689466Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2025-01-02T16:23:18.691549Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2025-01-02T16:23:18.696543Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-01-02T16:23:18.776104Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2025-01-02T16:23:18.790582Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1284308
+2025-01-02T16:23:18.791041Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1284317
+2025-01-02T16:23:18.791444Z 0 [Note] InnoDB: Database was not shutdown normally!
+2025-01-02T16:23:18.791794Z 0 [Note] InnoDB: Starting crash recovery.
+2025-01-02T16:23:18.993494Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-02T16:23:18.993974Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2025-01-02T16:23:18.994587Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2025-01-02T16:23:19.114365Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2025-01-02T16:23:19.117489Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2025-01-02T16:23:19.117987Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2025-01-02T16:23:19.118704Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-02T16:23:19.177080Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1284317
+2025-01-02T16:23:19.177771Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2025-01-02T16:23:19.178044Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-02T16:23:19.178889Z 0 [ERROR] InnoDB: Cannot open 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2025-01-02T16:23:19.179478Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2025-01-02T16:23:19.180733Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-01-02T16:23:19.182437Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2025-01-02T16:23:19.183011Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2025-01-02T16:23:19.183511Z 0 [Warning] 
+2025-01-02T16:23:19.183677Z 0 [Warning] 
+2025-01-02T16:23:19.185148Z 0 [Warning] CA certificate ca.pem is self signed.
+2025-01-02T16:23:19.185603Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2025-01-02T16:23:19.186350Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2025-01-02T16:23:19.186889Z 0 [Note] IPv6 is available.
+2025-01-02T16:23:19.187122Z 0 [Note]   - '::' resolves to '::';
+2025-01-02T16:23:19.187420Z 0 [Note] Server socket created on IP: '::'.
+2025-01-02T16:23:19.188224Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2025-01-02T16:23:19.192715Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2025-01-02T16:23:19.193195Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2025-01-02T16:23:19.193594Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2025-01-02T16:23:19.194003Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2025-01-02T16:23:19.194433Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2025-01-02T16:23:19.197069Z 0 [Warning] System table 'servers' is expected to be transactional.
+2025-01-02T16:23:19.198289Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:23:19.199850Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:23:19.201126Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:23:19.202246Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2025-01-02T16:23:19.202939Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:23:19.204145Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:23:19.205319Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2025-01-02T16:23:19.205939Z 0 [Note] Failed to start slave threads for channel ''
+2025-01-02T16:23:19.206655Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T16:23:19.207918Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T16:23:19.209179Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T16:23:19.210968Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.212072Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.214627Z 0 [ERROR] 
+2025-01-02T16:23:19.215437Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2025-01-02T16:23:19.217180Z 0 [ERROR] 
+2025-01-02T16:23:19.217517Z 0 [ERROR] 
+2025-01-02T16:23:19.217927Z 0 [ERROR] 
+2025-01-02T16:23:19.218285Z 0 [ERROR] 
+2025-01-02T16:23:19.218601Z 0 [ERROR] 
+2025-01-02T16:23:19.219152Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.220233Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.221581Z 0 [ERROR] 
+2025-01-02T16:23:19.221986Z 0 [ERROR] 
+2025-01-02T16:23:19.222342Z 0 [ERROR] 
+2025-01-02T16:23:19.222858Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.224030Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.225793Z 0 [ERROR] 
+2025-01-02T16:23:19.226140Z 0 [ERROR] 
+2025-01-02T16:23:19.226443Z 0 [ERROR] 
+2025-01-02T16:23:19.226744Z 0 [ERROR] 
+2025-01-02T16:23:19.227143Z 0 [ERROR] 
+2025-01-02T16:23:19.227451Z 0 [ERROR] 
+2025-01-02T16:23:19.227759Z 0 [ERROR] 
+2025-01-02T16:23:19.228064Z 0 [ERROR] 
+2025-01-02T16:23:19.228363Z 0 [ERROR] 
+2025-01-02T16:23:19.228693Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.229523Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:23:19.231398Z 0 [ERROR] 
+2025-01-02T16:23:19.231700Z 0 [ERROR] 
+2025-01-02T16:23:19.232004Z 0 [ERROR] 
+2025-01-02T16:23:19.232299Z 0 [ERROR] 
+2025-01-02T16:23:19.232608Z 0 [ERROR] 
+2025-01-02T16:23:19.232931Z 0 [ERROR] 
+2025-01-02T16:23:19.233225Z 0 [ERROR] 
+2025-01-02T16:23:19.233523Z 0 [ERROR] 
+2025-01-02T16:23:19.233827Z 0 [ERROR] 
+2025-01-02T16:23:19.234124Z 0 [ERROR] 
+2025-01-02T16:23:19.234424Z 0 [ERROR] 
+2025-01-02T16:23:19.234721Z 0 [ERROR] 
+2025-01-02T16:23:19.235023Z 0 [ERROR] 
+2025-01-02T16:23:19.235325Z 0 [ERROR] 
+2025-01-02T16:23:19.235622Z 0 [ERROR] 
+2025-01-02T16:23:19.235926Z 0 [ERROR] 
+2025-01-02T16:23:19.236222Z 0 [ERROR] 
+2025-01-02T16:23:19.236516Z 0 [ERROR] 
+2025-01-02T16:23:19.236815Z 0 [ERROR] 
+2025-01-02T16:23:19.237110Z 0 [ERROR] 
+2025-01-02T16:23:19.237418Z 0 [ERROR] 
+2025-01-02T16:23:19.237720Z 0 [ERROR] 
+2025-01-02T16:23:19.238018Z 0 [ERROR] 
+2025-01-02T16:23:19.238314Z 0 [ERROR] 
+2025-01-02T16:23:19.238607Z 0 [ERROR] 
+2025-01-02T16:23:19.238911Z 0 [ERROR] 
+2025-01-02T16:23:19.239267Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2025-01-02T16:23:19.239909Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2025-01-02T16:23:19.240679Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2025-01-02T16:23:19.241350Z 0 [Note] 
+2025-01-02T16:23:59.693949Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2025-01-02T16:23:59.694018Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2025-01-02T16:23:59.694369Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2025-01-02T16:23:59.694380Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 13340 ...
+2025-01-02T16:23:59.694908Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2025-01-02T16:23:59.702734Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2025-01-02T16:23:59.703309Z 0 [Note] InnoDB: Uses event mutexes
+2025-01-02T16:23:59.703566Z 0 [Note] InnoDB: Memory barrier is not used
+2025-01-02T16:23:59.703840Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2025-01-02T16:23:59.704387Z 0 [Note] InnoDB: Number of pools: 1
+2025-01-02T16:23:59.704701Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2025-01-02T16:23:59.706867Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2025-01-02T16:23:59.712176Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-01-02T16:23:59.781778Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2025-01-02T16:23:59.794971Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1284336
+2025-01-02T16:23:59.795377Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1284345
+2025-01-02T16:23:59.795778Z 0 [Note] InnoDB: Database was not shutdown normally!
+2025-01-02T16:23:59.796090Z 0 [Note] InnoDB: Starting crash recovery.
+2025-01-02T16:24:00.002073Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-02T16:24:00.002451Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2025-01-02T16:24:00.003068Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2025-01-02T16:24:00.143458Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2025-01-02T16:24:00.146789Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2025-01-02T16:24:00.147263Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2025-01-02T16:24:00.147936Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-02T16:24:00.212658Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1284345
+2025-01-02T16:24:00.213490Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2025-01-02T16:24:00.213593Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-02T16:24:00.214624Z 0 [ERROR] InnoDB: Cannot open 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2025-01-02T16:24:00.215682Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2025-01-02T16:24:00.216689Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-01-02T16:24:00.218473Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2025-01-02T16:24:00.219035Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2025-01-02T16:24:00.219532Z 0 [Warning] 
+2025-01-02T16:24:00.219689Z 0 [Warning] 
+2025-01-02T16:24:00.221244Z 0 [Warning] CA certificate ca.pem is self signed.
+2025-01-02T16:24:00.221713Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2025-01-02T16:24:00.222493Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2025-01-02T16:24:00.223080Z 0 [Note] IPv6 is available.
+2025-01-02T16:24:00.223325Z 0 [Note]   - '::' resolves to '::';
+2025-01-02T16:24:00.223657Z 0 [Note] Server socket created on IP: '::'.
+2025-01-02T16:24:00.224565Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2025-01-02T16:24:00.229765Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2025-01-02T16:24:00.230344Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2025-01-02T16:24:00.230863Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2025-01-02T16:24:00.231238Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2025-01-02T16:24:00.231683Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2025-01-02T16:24:00.233883Z 0 [Warning] System table 'servers' is expected to be transactional.
+2025-01-02T16:24:00.235153Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:24:00.236713Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:24:00.238075Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:24:00.239234Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2025-01-02T16:24:00.239939Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:24:00.241149Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-02T16:24:00.242599Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2025-01-02T16:24:00.243132Z 0 [Note] Failed to start slave threads for channel ''
+2025-01-02T16:24:00.243826Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T16:24:00.245006Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T16:24:00.246196Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-02T16:24:00.248084Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.249199Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.251676Z 0 [ERROR] 
+2025-01-02T16:24:00.252331Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2025-01-02T16:24:00.254326Z 0 [ERROR] 
+2025-01-02T16:24:00.254662Z 0 [ERROR] 
+2025-01-02T16:24:00.254968Z 0 [ERROR] 
+2025-01-02T16:24:00.255281Z 0 [ERROR] 
+2025-01-02T16:24:00.255611Z 0 [ERROR] 
+2025-01-02T16:24:00.256112Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.257096Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.258415Z 0 [ERROR] 
+2025-01-02T16:24:00.258758Z 0 [ERROR] 
+2025-01-02T16:24:00.259149Z 0 [ERROR] 
+2025-01-02T16:24:00.259964Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.261157Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.262674Z 0 [ERROR] 
+2025-01-02T16:24:00.262995Z 0 [ERROR] 
+2025-01-02T16:24:00.263387Z 0 [ERROR] 
+2025-01-02T16:24:00.263724Z 0 [ERROR] 
+2025-01-02T16:24:00.264040Z 0 [ERROR] 
+2025-01-02T16:24:00.264409Z 0 [ERROR] 
+2025-01-02T16:24:00.264720Z 0 [ERROR] 
+2025-01-02T16:24:00.265039Z 0 [ERROR] 
+2025-01-02T16:24:00.265361Z 0 [ERROR] 
+2025-01-02T16:24:00.265782Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.266687Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-02T16:24:00.268736Z 0 [ERROR] 
+2025-01-02T16:24:00.269057Z 0 [ERROR] 
+2025-01-02T16:24:00.269373Z 0 [ERROR] 
+2025-01-02T16:24:00.269679Z 0 [ERROR] 
+2025-01-02T16:24:00.270003Z 0 [ERROR] 
+2025-01-02T16:24:00.270325Z 0 [ERROR] 
+2025-01-02T16:24:00.270642Z 0 [ERROR] 
+2025-01-02T16:24:00.270948Z 0 [ERROR] 
+2025-01-02T16:24:00.271251Z 0 [ERROR] 
+2025-01-02T16:24:00.271695Z 0 [ERROR] 
+2025-01-02T16:24:00.272015Z 0 [ERROR] 
+2025-01-02T16:24:00.272338Z 0 [ERROR] 
+2025-01-02T16:24:00.272649Z 0 [ERROR] 
+2025-01-02T16:24:00.273048Z 0 [ERROR] 
+2025-01-02T16:24:00.273465Z 0 [ERROR] 
+2025-01-02T16:24:00.273775Z 0 [ERROR] 
+2025-01-02T16:24:00.274080Z 0 [ERROR] 
+2025-01-02T16:24:00.274400Z 0 [ERROR] 
+2025-01-02T16:24:00.274703Z 0 [ERROR] 
+2025-01-02T16:24:00.275012Z 0 [ERROR] 
+2025-01-02T16:24:00.275340Z 0 [ERROR] 
+2025-01-02T16:24:00.275649Z 0 [ERROR] 
+2025-01-02T16:24:00.275959Z 0 [ERROR] 
+2025-01-02T16:24:00.276268Z 0 [ERROR] 
+2025-01-02T16:24:00.276613Z 0 [ERROR] 
+2025-01-02T16:24:00.276915Z 0 [ERROR] 
+2025-01-02T16:24:00.277265Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2025-01-02T16:24:00.277979Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2025-01-02T16:24:00.278745Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2025-01-02T16:24:00.279622Z 0 [Note] 
+2025-01-02T16:24:20.643351Z 17 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:24:20.643740Z 17 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T16:24:20.726733Z 17 [Note] 
+2025-01-02T16:24:20.733841Z 18 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:24:20.734213Z 18 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T16:24:46.399322Z 21 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:24:46.399706Z 21 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_files` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-02T16:25:11.942098Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:25:11.942546Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:25:11.997789Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:25:11.998208Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:38:00.227117Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:38:00.227495Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:39:06.684923Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:39:06.685337Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:39:39.456458Z 68 [Note] 
+2025-01-02T16:40:06.553086Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:40:06.553458Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:40:16.674849Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:40:16.675278Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:40:32.356132Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:40:32.356564Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-02T16:40:32.407206Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-02T16:40:32.407614Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T16:25:01.757289Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2025-01-03T16:25:01.757355Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2025-01-03T16:25:01.757752Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2025-01-03T16:25:01.757768Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 11444 ...
+2025-01-03T16:25:01.758297Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2025-01-03T16:25:01.801795Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2025-01-03T16:25:01.802320Z 0 [Note] InnoDB: Uses event mutexes
+2025-01-03T16:25:01.802564Z 0 [Note] InnoDB: Memory barrier is not used
+2025-01-03T16:25:01.802842Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2025-01-03T16:25:01.803377Z 0 [Note] InnoDB: Number of pools: 1
+2025-01-03T16:25:01.803692Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2025-01-03T16:25:01.805772Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2025-01-03T16:25:01.810718Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-01-03T16:25:01.893808Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2025-01-03T16:25:01.908263Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1292312
+2025-01-03T16:25:01.908691Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1292321
+2025-01-03T16:25:01.909097Z 0 [Note] InnoDB: Database was not shutdown normally!
+2025-01-03T16:25:01.909463Z 0 [Note] InnoDB: Starting crash recovery.
+2025-01-03T16:25:02.125155Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-03T16:25:02.125538Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2025-01-03T16:25:02.126184Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2025-01-03T16:25:02.373627Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2025-01-03T16:25:02.376603Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2025-01-03T16:25:02.377072Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2025-01-03T16:25:02.377816Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-03T16:25:02.428669Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1292321
+2025-01-03T16:25:02.429350Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2025-01-03T16:25:02.429358Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-03T16:25:02.430372Z 0 [ERROR] InnoDB: Cannot open 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2025-01-03T16:25:02.431023Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2025-01-03T16:25:02.432388Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-01-03T16:25:02.434078Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2025-01-03T16:25:02.434655Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2025-01-03T16:25:02.435153Z 0 [Warning] 
+2025-01-03T16:25:02.435310Z 0 [Warning] 
+2025-01-03T16:25:02.437121Z 0 [Warning] CA certificate ca.pem is self signed.
+2025-01-03T16:25:02.437547Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2025-01-03T16:25:02.438258Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2025-01-03T16:25:02.438785Z 0 [Note] IPv6 is available.
+2025-01-03T16:25:02.439025Z 0 [Note]   - '::' resolves to '::';
+2025-01-03T16:25:02.439334Z 0 [Note] Server socket created on IP: '::'.
+2025-01-03T16:25:02.440108Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2025-01-03T16:25:02.445204Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2025-01-03T16:25:02.445643Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2025-01-03T16:25:02.446038Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2025-01-03T16:25:02.446414Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2025-01-03T16:25:02.446857Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2025-01-03T16:25:02.449156Z 0 [Warning] System table 'servers' is expected to be transactional.
+2025-01-03T16:25:02.450265Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-03T16:25:02.451643Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-03T16:25:02.452853Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-03T16:25:02.454014Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2025-01-03T16:25:02.454725Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-03T16:25:02.455934Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-03T16:25:02.457068Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2025-01-03T16:25:02.457600Z 0 [Note] Failed to start slave threads for channel ''
+2025-01-03T16:25:02.458309Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-03T16:25:02.459510Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-03T16:25:02.460715Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-03T16:25:02.462475Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.463519Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.466135Z 0 [ERROR] 
+2025-01-03T16:25:02.466810Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2025-01-03T16:25:02.468580Z 0 [ERROR] 
+2025-01-03T16:25:02.468912Z 0 [ERROR] 
+2025-01-03T16:25:02.469237Z 0 [ERROR] 
+2025-01-03T16:25:02.469562Z 0 [ERROR] 
+2025-01-03T16:25:02.469888Z 0 [ERROR] 
+2025-01-03T16:25:02.470405Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.471399Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.472778Z 0 [ERROR] 
+2025-01-03T16:25:02.473126Z 0 [ERROR] 
+2025-01-03T16:25:02.473493Z 0 [ERROR] 
+2025-01-03T16:25:02.474021Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.475056Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.476640Z 0 [ERROR] 
+2025-01-03T16:25:02.476955Z 0 [ERROR] 
+2025-01-03T16:25:02.477255Z 0 [ERROR] 
+2025-01-03T16:25:02.477556Z 0 [ERROR] 
+2025-01-03T16:25:02.477856Z 0 [ERROR] 
+2025-01-03T16:25:02.478159Z 0 [ERROR] 
+2025-01-03T16:25:02.478461Z 0 [ERROR] 
+2025-01-03T16:25:02.478762Z 0 [ERROR] 
+2025-01-03T16:25:02.479062Z 0 [ERROR] 
+2025-01-03T16:25:02.479378Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.480216Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-03T16:25:02.482118Z 0 [ERROR] 
+2025-01-03T16:25:02.482415Z 0 [ERROR] 
+2025-01-03T16:25:02.482715Z 0 [ERROR] 
+2025-01-03T16:25:02.483007Z 0 [ERROR] 
+2025-01-03T16:25:02.483310Z 0 [ERROR] 
+2025-01-03T16:25:02.483635Z 0 [ERROR] 
+2025-01-03T16:25:02.483932Z 0 [ERROR] 
+2025-01-03T16:25:02.484228Z 0 [ERROR] 
+2025-01-03T16:25:02.484531Z 0 [ERROR] 
+2025-01-03T16:25:02.484831Z 0 [ERROR] 
+2025-01-03T16:25:02.485129Z 0 [ERROR] 
+2025-01-03T16:25:02.485426Z 0 [ERROR] 
+2025-01-03T16:25:02.485725Z 0 [ERROR] 
+2025-01-03T16:25:02.486022Z 0 [ERROR] 
+2025-01-03T16:25:02.486317Z 0 [ERROR] 
+2025-01-03T16:25:02.486624Z 0 [ERROR] 
+2025-01-03T16:25:02.486922Z 0 [ERROR] 
+2025-01-03T16:25:02.487214Z 0 [ERROR] 
+2025-01-03T16:25:02.487512Z 0 [ERROR] 
+2025-01-03T16:25:02.487812Z 0 [ERROR] 
+2025-01-03T16:25:02.488120Z 0 [ERROR] 
+2025-01-03T16:25:02.488427Z 0 [ERROR] 
+2025-01-03T16:25:02.488720Z 0 [ERROR] 
+2025-01-03T16:25:02.489016Z 0 [ERROR] 
+2025-01-03T16:25:02.489308Z 0 [ERROR] 
+2025-01-03T16:25:02.489608Z 0 [ERROR] 
+2025-01-03T16:25:02.489956Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2025-01-03T16:25:02.490581Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2025-01-03T16:25:02.491405Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2025-01-03T16:25:02.492109Z 0 [Note] 
+2025-01-03T16:25:23.867436Z 19 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:25:23.868111Z 19 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_files` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-03T16:25:23.905238Z 19 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:25:23.905675Z 19 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-03T16:25:23.929423Z 19 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:25:23.929788Z 19 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-03T16:25:31.562300Z 27 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:26:58.896819Z 35 [Note] 
+2025-01-03T16:27:06.553026Z 38 [Note] 
+2025-01-03T16:27:36.402487Z 41 [Note] 
+2025-01-03T16:27:54.639478Z 45 [Note] 
+2025-01-03T16:34:52.647097Z 48 [Note] 
+2025-01-03T16:35:10.549116Z 50 [Note] 
+2025-01-03T16:45:44.431891Z 53 [Note] 
+2025-01-03T16:51:06.235239Z 58 [Note] 
+2025-01-03T16:52:42.581883Z 62 [Note] 
+2025-01-03T16:52:57.694609Z 64 [Note] 
+2025-01-03T16:53:35.289176Z 66 [Note] 
+2025-01-03T16:54:21.418146Z 69 [Note] 
+2025-01-03T16:54:48.528793Z 71 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:54:48.529170Z 71 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_registrations` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-03T16:55:02.018194Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:55:02.018635Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T16:55:13.826996Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:55:13.827569Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T16:55:34.002025Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T16:55:34.002396Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T16:59:42.378360Z 111 [Note] 
+2025-01-03T17:00:23.607010Z 114 [Note] 
+2025-01-03T17:03:32.810935Z 117 [Note] 
+2025-01-03T17:03:44.708782Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:03:44.709227Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:04:01.319113Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:04:01.319549Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:04:07.937140Z 163 [Note] 
+2025-01-03T17:09:09.608977Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:09:09.609346Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:09:21.220627Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:09:21.221153Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:09:34.462019Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:09:34.462398Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:10:23.313340Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:10:23.313763Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:10:33.248084Z 196 [Note] 
+2025-01-03T17:11:28.086114Z 213 [Note] 
+2025-01-03T17:11:44.882468Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:11:44.882834Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:11:44.956889Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:11:44.957279Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:11:54.271861Z 218 [Note] 
+2025-01-03T17:12:23.344129Z 223 [Note] 
+2025-01-03T17:12:33.863603Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:12:33.864042Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:12:45.407154Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:12:45.407709Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:13:44.423181Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:13:44.423604Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:13:55.787020Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:13:55.787459Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:14:07.929707Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:14:07.930185Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:19:13.201235Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:19:13.201618Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:19:28.835481Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:19:28.835935Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:26:36.660156Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:26:36.660662Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:26:48.251855Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:26:48.252281Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:27:13.410543Z 288 [Note] 
+2025-01-03T17:27:23.563594Z 291 [Note] 
+2025-01-03T17:27:53.190086Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:27:53.190530Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:27:53.244458Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:27:53.244896Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:28:28.921687Z 323 [Note] 
+2025-01-03T17:37:19.281306Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:37:19.281765Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:37:36.036985Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:37:36.037448Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:39:23.729494Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:39:23.729880Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:39:35.315555Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:39:35.316104Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:42:29.517212Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:42:29.517802Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:44:49.498862Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:44:49.499244Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:45:00.420966Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:45:00.421440Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:45:19.458276Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:45:19.458726Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T17:49:25.379284Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T17:49:25.379859Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:06:33.642523Z 421 [Note] 
+2025-01-03T18:12:43.376678Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:12:43.377070Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:14:25.476731Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:14:25.477207Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:14:40.344099Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:14:40.344502Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:14:53.903927Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:14:53.904311Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:14:57.295973Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:14:57.296348Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:15:10.708036Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:15:10.708431Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:15:18.328374Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:15:18.328795Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:15:28.343860Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:15:28.344246Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:15:29.035694Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:15:29.036080Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:15:39.189507Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:15:39.189961Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:16:49.663080Z 612 [Note] 
+2025-01-03T18:18:32.523984Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:18:32.524464Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:33:52.345023Z 633 [Note] 
+2025-01-03T18:35:38.457320Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:35:38.457693Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:36:09.158574Z 638 [Note] 
+2025-01-03T18:39:14.848584Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:39:14.849024Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:40:06.771759Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:40:06.772234Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:40:17.161976Z 660 [Note] 
+2025-01-03T18:40:51.471061Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:40:51.471495Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:43:05.138989Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:43:05.139379Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:43:13.106227Z 687 [Note] 
+2025-01-03T18:44:02.351355Z 697 [Note] 
+2025-01-03T18:44:17.127428Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:44:17.127804Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:44:29.511539Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-03T18:44:29.511984Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-03T18:44:44.351690Z 710 [Note] 
+2025-01-04T13:16:35.345581Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2025-01-04T13:16:35.346392Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2025-01-04T13:16:35.347378Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2025-01-04T13:16:35.347410Z 0 [Note] D:\Programming\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 17748 ...
+2025-01-04T13:16:35.357019Z 0 [ERROR] Error message file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2025-01-04T13:16:35.385077Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2025-01-04T13:16:35.385519Z 0 [Note] InnoDB: Uses event mutexes
+2025-01-04T13:16:35.385785Z 0 [Note] InnoDB: Memory barrier is not used
+2025-01-04T13:16:35.386067Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2025-01-04T13:16:35.418501Z 0 [Note] InnoDB: Number of pools: 1
+2025-01-04T13:16:35.422296Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2025-01-04T13:16:35.425281Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2025-01-04T13:16:35.431497Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-01-04T13:16:35.661125Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2025-01-04T13:16:35.663532Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1398199
+2025-01-04T13:16:35.663968Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1398208
+2025-01-04T13:16:35.664386Z 0 [Note] InnoDB: Database was not shutdown normally!
+2025-01-04T13:16:35.664709Z 0 [Note] InnoDB: Starting crash recovery.
+2025-01-04T13:16:36.475698Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-04T13:16:36.476104Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2025-01-04T13:16:36.476813Z 0 [Note] InnoDB: Setting file 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2025-01-04T13:16:36.855230Z 0 [Note] InnoDB: File 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2025-01-04T13:16:36.858485Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2025-01-04T13:16:36.858954Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2025-01-04T13:16:36.859632Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-04T13:16:36.916097Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-04T13:16:36.978888Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1398208
+2025-01-04T13:16:36.979758Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-04T13:16:36.980550Z 0 [ERROR] InnoDB: Cannot open 'D:\Programming\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2025-01-04T13:16:37.045794Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2025-01-04T13:16:37.391686Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2025-01-04T13:16:37.478661Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-01-04T13:16:37.613992Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2025-01-04T13:16:37.614793Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2025-01-04T13:16:37.615540Z 0 [Warning] 
+2025-01-04T13:16:37.615752Z 0 [Warning] 
+2025-01-04T13:16:37.644516Z 0 [Warning] CA certificate ca.pem is self signed.
+2025-01-04T13:16:37.680462Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2025-01-04T13:16:37.711603Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2025-01-04T13:16:37.712375Z 0 [Note] IPv6 is available.
+2025-01-04T13:16:37.712701Z 0 [Note]   - '::' resolves to '::';
+2025-01-04T13:16:37.713133Z 0 [Note] Server socket created on IP: '::'.
+2025-01-04T13:16:37.714374Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2025-01-04T13:16:38.105339Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2025-01-04T13:16:38.105764Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2025-01-04T13:16:38.106161Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2025-01-04T13:16:38.106569Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2025-01-04T13:16:38.107040Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2025-01-04T13:16:38.193876Z 0 [Warning] System table 'servers' is expected to be transactional.
+2025-01-04T13:16:38.300785Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-04T13:16:38.330804Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-04T13:16:38.332114Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-04T13:16:38.333242Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2025-01-04T13:16:38.360840Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-04T13:16:38.362105Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2025-01-04T13:16:38.363211Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2025-01-04T13:16:38.368248Z 0 [Note] Failed to start slave threads for channel ''
+2025-01-04T13:16:38.418139Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-04T13:16:38.421329Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-04T13:16:38.430469Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2025-01-04T13:16:38.448393Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.449862Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.456569Z 0 [ERROR] 
+2025-01-04T13:16:38.469571Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2025-01-04T13:16:38.488512Z 0 [ERROR] 
+2025-01-04T13:16:38.489371Z 0 [ERROR] 
+2025-01-04T13:16:38.490165Z 0 [ERROR] 
+2025-01-04T13:16:38.490916Z 0 [ERROR] 
+2025-01-04T13:16:38.491733Z 0 [ERROR] 
+2025-01-04T13:16:38.510981Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.512499Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.532631Z 0 [ERROR] 
+2025-01-04T13:16:38.533454Z 0 [ERROR] 
+2025-01-04T13:16:38.534334Z 0 [ERROR] 
+2025-01-04T13:16:38.538639Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.547500Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.557358Z 0 [ERROR] 
+2025-01-04T13:16:38.557717Z 0 [ERROR] 
+2025-01-04T13:16:38.558091Z 0 [ERROR] 
+2025-01-04T13:16:38.558511Z 0 [ERROR] 
+2025-01-04T13:16:38.558876Z 0 [ERROR] 
+2025-01-04T13:16:38.559305Z 0 [ERROR] 
+2025-01-04T13:16:38.559653Z 0 [ERROR] 
+2025-01-04T13:16:38.559952Z 0 [ERROR] 
+2025-01-04T13:16:38.560318Z 0 [ERROR] 
+2025-01-04T13:16:38.564180Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.565496Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2025-01-04T13:16:38.573260Z 0 [ERROR] 
+2025-01-04T13:16:38.573577Z 0 [ERROR] 
+2025-01-04T13:16:38.573880Z 0 [ERROR] 
+2025-01-04T13:16:38.574180Z 0 [ERROR] 
+2025-01-04T13:16:38.574500Z 0 [ERROR] 
+2025-01-04T13:16:38.574858Z 0 [ERROR] 
+2025-01-04T13:16:38.575166Z 0 [ERROR] 
+2025-01-04T13:16:38.575551Z 0 [ERROR] 
+2025-01-04T13:16:38.575872Z 0 [ERROR] 
+2025-01-04T13:16:38.576213Z 0 [ERROR] 
+2025-01-04T13:16:38.576594Z 0 [ERROR] 
+2025-01-04T13:16:38.576907Z 0 [ERROR] 
+2025-01-04T13:16:38.577212Z 0 [ERROR] 
+2025-01-04T13:16:38.577532Z 0 [ERROR] 
+2025-01-04T13:16:38.577845Z 0 [ERROR] 
+2025-01-04T13:16:38.578148Z 0 [ERROR] 
+2025-01-04T13:16:38.578616Z 0 [ERROR] 
+2025-01-04T13:16:38.578938Z 0 [ERROR] 
+2025-01-04T13:16:38.579247Z 0 [ERROR] 
+2025-01-04T13:16:38.579547Z 0 [ERROR] 
+2025-01-04T13:16:38.579875Z 0 [ERROR] 
+2025-01-04T13:16:38.580205Z 0 [ERROR] 
+2025-01-04T13:16:38.580523Z 0 [ERROR] 
+2025-01-04T13:16:38.580817Z 0 [ERROR] 
+2025-01-04T13:16:38.581123Z 0 [ERROR] 
+2025-01-04T13:16:38.581433Z 0 [ERROR] 
+2025-01-04T13:16:38.594824Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2025-01-04T13:16:38.595549Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2025-01-04T13:16:38.644836Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2025-01-04T13:16:38.645579Z 0 [Note] 
+2025-01-04T13:16:48.046501Z 19 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:16:48.057980Z 19 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T13:18:23.394092Z 23 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:18:23.394471Z 23 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T13:18:35.957690Z 27 [Note] 
+2025-01-04T13:24:30.320124Z 30 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:24:30.320506Z 30 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_files` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T13:25:04.097360Z 33 [Note] 
+2025-01-04T13:25:04.141797Z 34 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:25:04.142202Z 34 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_registrations` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T13:26:09.688495Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:26:09.688887Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T13:31:29.234893Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:31:29.235350Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T13:31:29.278473Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:31:29.278929Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T13:33:16.962713Z 51 [Note] 
+2025-01-04T13:34:16.896320Z 57 [Note] 
+2025-01-04T13:36:05.788889Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:36:05.789344Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T13:43:06.708066Z 101 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:43:06.710281Z 101 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:43:06.710652Z 101 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`eventmessages` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T13:58:54.791291Z 178 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T13:58:54.791663Z 178 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`eventmessages` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T14:34:18.916643Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T14:34:18.917085Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T14:45:02.956161Z 279 [Note] 
+2025-01-04T14:45:04.769646Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T14:45:04.770032Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T14:45:17.158268Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T14:45:17.158656Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T14:47:21.522751Z 294 [Note] 
+2025-01-04T14:47:33.038979Z 297 [Note] 
+2025-01-04T14:47:35.834622Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T14:47:35.835027Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T14:52:29.176303Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T14:52:29.176699Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:13:58.236243Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:13:58.236663Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:14:38.138431Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:14:38.138814Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:18:09.326154Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:18:09.326549Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:22:16.318219Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:22:16.318600Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:22:42.266459Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:22:42.266974Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:22:52.273024Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:22:52.273486Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:23:11.272913Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:23:11.273361Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:23:22.484424Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:23:22.484905Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:23:38.663346Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:23:38.663728Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:23:55.385323Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:23:55.385778Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:24:33.753018Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:24:33.753396Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:24:46.307377Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:24:46.307846Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:28:21.033971Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:28:21.034364Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:28:33.578113Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:28:33.578536Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:28:49.328616Z 370 [Note] 
+2025-01-04T15:29:08.334827Z 376 [Note] 
+2025-01-04T15:29:11.145525Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:29:11.145921Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:29:21.280032Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:29:21.280413Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:29:48.904880Z 387 [Note] 
+2025-01-04T15:29:58.608475Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:29:58.608868Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:30:11.457279Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:30:11.457770Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:36:56.072744Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:36:56.073135Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:37:37.638874Z 410 [Note] 
+2025-01-04T15:37:40.447373Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:37:40.447768Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:37:55.139129Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:37:55.139652Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:38:07.725688Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:38:07.726146Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:38:30.402121Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:38:30.402580Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:44:46.898528Z 431 [Note] 
+2025-01-04T15:44:51.813554Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:44:51.813936Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:46:14.208538Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:46:14.209057Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:48:43.141633Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:48:43.142081Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:49:00.307664Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:49:00.308149Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:49:10.314637Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:49:10.315162Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:51:15.904561Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:51:15.904954Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:51:32.214339Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:51:32.214793Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:52:52.355823Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:52:52.356220Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:53:08.467605Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:53:08.468016Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:53:39.691933Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:53:39.692372Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:54:15.316913Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:54:15.317339Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T15:57:43.507500Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T15:57:43.507893Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:10:31.186637Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:10:31.187189Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:10:44.762167Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:10:44.762570Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:10:56.436514Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:10:56.436942Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:11:10.389977Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:11:10.390380Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:11:25.790020Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:11:25.790519Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:11:40.578219Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:11:40.578770Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:11:46.539349Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:11:46.539755Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:12:01.102621Z 502 [Note] 
+2025-01-04T16:12:19.740230Z 508 [Note] 
+2025-01-04T16:12:55.615142Z 515 [Note] 
+2025-01-04T16:14:30.492750Z 529 [Note] 
+2025-01-04T16:17:29.413760Z 535 [Note] 
+2025-01-04T16:21:48.710153Z 541 [Note] 
+2025-01-04T16:23:28.370267Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:23:28.370766Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:38:32.172837Z 569 [Note] 
+2025-01-04T16:41:20.716319Z 573 [Note] 
+2025-01-04T16:41:37.391553Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:41:37.391954Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:45:17.356705Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:45:17.357106Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:48:03.919781Z 601 [Note] 
+2025-01-04T16:48:14.350553Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:48:14.351030Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:48:28.117952Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:48:28.118477Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:48:42.089946Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:48:42.090337Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:49:10.279620Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:49:10.280074Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:49:28.859822Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:49:28.860317Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:49:38.862435Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:49:38.862912Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:51:20.034062Z 648 [Note] 
+2025-01-04T16:55:47.079838Z 657 [Note] 
+2025-01-04T16:56:11.891953Z 668 [Note] 
+2025-01-04T16:56:18.864039Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T16:56:18.864429Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T16:58:59.874015Z 675 [Note] 
+2025-01-04T18:11:28.102325Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 301484ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2025-01-04T18:12:02.633246Z 684 [Note] 
+2025-01-04T18:12:05.975265Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:12:05.975689Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:12:21.373593Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:12:21.374008Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:16:15.149284Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:16:15.149733Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:16:28.198531Z 694 [Note] 
+2025-01-04T18:16:53.533630Z 700 [Note] 
+2025-01-04T18:20:45.833551Z 709 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:20:45.835665Z 709 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:20:45.836039Z 709 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`attendance` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T18:22:08.984040Z 737 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:22:08.984436Z 737 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:22:09.125470Z 737 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:22:09.125936Z 737 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:22:09.127987Z 737 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:22:09.128360Z 737 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T18:35:27.183263Z 794 [Note] 
+2025-01-04T18:36:28.102913Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:36:28.103285Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:37:24.719618Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:37:24.720050Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:37:34.721124Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:37:34.721503Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:37:38.282302Z 807 [Note] 
+2025-01-04T18:37:41.810955Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:37:41.811338Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:37:50.327406Z 815 [Note] 
+2025-01-04T18:37:53.193857Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:37:53.194300Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:38:04.441880Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:38:04.442257Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:38:10.444785Z 820 [Note] 
+2025-01-04T18:38:13.229206Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:38:13.229589Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:38:23.909420Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:38:23.909871Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:38:45.962065Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:38:45.962440Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:40:20.992460Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:40:20.992842Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:40:36.042910Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:40:36.043340Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`attendance` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:47:51.270186Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:47:51.270576Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:48:03.828171Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:48:03.828571Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`attendance` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:48:19.748287Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:48:19.748742Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:48:29.750357Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:48:29.750751Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`attendance` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:56:24.514229Z 887 [Note] 
+2025-01-04T18:59:00.126733Z 913 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:59:00.127142Z 913 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:59:00.209643Z 913 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:59:00.210043Z 913 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T18:59:00.211943Z 913 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T18:59:00.212308Z 913 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:02:31.224101Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:02:31.224601Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:02:31.266339Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:02:31.266778Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:03:56.059907Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:03:56.060300Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:03:56.107390Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:03:56.107768Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:16:51.129907Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:16:51.130314Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:34:28.202839Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:34:28.203250Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:35:21.639700Z 1070 [Note] 
+2025-01-04T19:36:10.758905Z 1073 [Note] 
+2025-01-04T19:36:46.491798Z 1082 [Note] 
+2025-01-04T19:36:56.452774Z 1085 [Note] 
+2025-01-04T19:37:00.439347Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:37:00.439746Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:37:49.282099Z 1109 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:37:49.284049Z 1109 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:37:49.284436Z 1109 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`approved` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:40:31.812011Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:40:31.812434Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:40:33.657581Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:40:33.658019Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`approved` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:43:02.171260Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:43:02.171694Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`approved` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:43:14.691348Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:43:14.691827Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`approved` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:43:40.620431Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:43:40.620903Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`approved` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:47:53.378986Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.379366Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`approved` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:53.532856Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.540963Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.541340Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`attendance` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:53.638906Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.644334Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.644736Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_files` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:53.747497Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.752636Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.753010Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_registrations` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:53.896493Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.900161Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:53.900535Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`eventmessages` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:54.046885Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:54.050545Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:54.050918Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:54.194230Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:54.199418Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:47:54.199852Z 1226 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2025-01-04T19:47:54.352877Z 1226 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:49:26.940277Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:49:26.940778Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:50:38.785400Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:50:38.785794Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:51:21.528670Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:51:21.529199Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:51:53.560803Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:51:53.561201Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`users` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:52:17.689360Z 1286 [Note] 
+2025-01-04T19:53:38.783536Z 1293 [Note] 
+2025-01-04T19:55:17.700233Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:55:17.700624Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:55:17.744734Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T19:55:17.745104Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T19:55:26.986046Z 1298 [Note] 
+2025-01-04T20:01:30.807503Z 1323 [Note] 
+2025-01-04T20:02:05.878733Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:02:05.879174Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`events` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:02:05.928046Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:02:05.928416Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_files` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:02:47.846534Z 1342 [Note] 
+2025-01-04T20:03:19.335338Z 1348 [Note] 
+2025-01-04T20:03:29.654458Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:03:29.654838Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:03:49.942192Z 1357 [Note] 
+2025-01-04T20:04:16.263815Z 1363 [Note] 
+2025-01-04T20:04:39.894327Z 1369 [Note] 
+2025-01-04T20:04:41.468991Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:04:41.469398Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:04:52.768450Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:04:52.768840Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`attendance` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:05:02.504502Z 1378 [Note] 
+2025-01-04T20:05:17.743953Z 1385 [Note] 
+2025-01-04T20:05:19.051944Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:05:19.052344Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:05:30.785005Z 1392 [Note] 
+2025-01-04T20:05:37.914666Z 1396 [Note] 
+2025-01-04T20:06:01.288162Z 1401 [Note] 
+2025-01-04T20:06:08.978050Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:06:08.978431Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`attendance` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:06:14.104024Z 1407 [Note] 
+2025-01-04T20:06:34.883634Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2025-01-04T20:06:34.884014Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`eventmessages` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2025-01-04T20:07:12.447070Z 1415 [Note] 
+2025-01-05T00:48:11.817731Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2025-01-05T00:48:11.817816Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2025-01-05T00:48:11.818248Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2025-01-05T00:48:11.818285Z 0 [Note] E:\A System for Campus Event Management System\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 19700 ...
+2025-01-05T00:48:11.825207Z 0 [ERROR] Error message file 'E:\A System for Campus Event Management System\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2025-01-05T00:48:11.853799Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2025-01-05T00:48:11.854499Z 0 [Note] InnoDB: Uses event mutexes
+2025-01-05T00:48:11.854960Z 0 [Note] InnoDB: Memory barrier is not used
+2025-01-05T00:48:11.855463Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2025-01-05T00:48:11.856324Z 0 [Note] InnoDB: Number of pools: 1
+2025-01-05T00:48:11.856887Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2025-01-05T00:48:11.859331Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2025-01-05T00:48:11.864746Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-01-05T00:48:12.041832Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2025-01-05T00:48:12.048122Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1570461
+2025-01-05T00:48:12.048830Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1570470
+2025-01-05T00:48:12.049544Z 0 [Note] InnoDB: Database was not shutdown normally!
+2025-01-05T00:48:12.050128Z 0 [Note] InnoDB: Starting crash recovery.
+2025-01-05T00:48:12.466962Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-05T00:48:12.467626Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2025-01-05T00:48:12.468490Z 0 [Note] InnoDB: Setting file 'E:\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2025-01-05T00:48:12.564861Z 0 [Note] InnoDB: File 'E:\A System for Campus Event Management System\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2025-01-05T00:48:12.567145Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2025-01-05T00:48:12.568018Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2025-01-05T00:48:12.569019Z 0 [Note] InnoDB: Waiting for purge to start
+2025-01-05T00:48:12.634600Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1570470
+2025-01-05T00:48:12.635742Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2025-01-05T00:48:12.635781Z 0 [Note] InnoDB: Loading buffer pool(s) from E:\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-05T00:48:12.637617Z 0 [ERROR] InnoDB: Cannot open 'E:\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool' for reading: No such file or directory
+2025-01-05T00:48:12.643898Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2025-01-05T00:48:12.649576Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-01-05T00:48:12.652318Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2025-01-05T00:48:12.653343Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2025-01-05T00:48:12.654242Z 0 [Warning] 
+2025-01-05T00:48:12.654527Z 0 [Warning] 
+2025-01-05T00:48:12.662570Z 0 [Warning] CA certificate ca.pem is self signed.
+2025-01-05T00:48:12.663281Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2025-01-05T00:48:12.667865Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2025-01-05T00:48:12.668709Z 0 [Note] IPv6 is available.
+2025-01-05T00:48:12.669131Z 0 [Note]   - '::' resolves to '::';
+2025-01-05T00:48:12.669656Z 0 [Note] Server socket created on IP: '::'.
+2025-01-05T00:48:12.670194Z 0 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2025-01-05T00:48:12.670917Z 0 [ERROR] Do you already have another mysqld server running on port: 3306 ?
+2025-01-05T00:48:12.671652Z 0 [ERROR] Aborting
+
+2025-01-05T00:48:12.672011Z 0 [Note] Binlog end
+2025-01-05T00:48:12.672397Z 0 [Note] Shutting down plugin 'ngram'
+2025-01-05T00:48:12.672861Z 0 [Note] Shutting down plugin 'partition'
+2025-01-05T00:48:12.673340Z 0 [Note] Shutting down plugin 'BLACKHOLE'
+2025-01-05T00:48:12.673858Z 0 [Note] Shutting down plugin 'ARCHIVE'
+2025-01-05T00:48:12.674320Z 0 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2025-01-05T00:48:12.674895Z 0 [Note] Shutting down plugin 'MRG_MYISAM'
+2025-01-05T00:48:12.675386Z 0 [Note] Shutting down plugin 'MyISAM'
+2025-01-05T00:48:12.675867Z 0 [Note] Shutting down plugin 'INNODB_SYS_VIRTUAL'
+2025-01-05T00:48:12.676407Z 0 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2025-01-05T00:48:12.676966Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2025-01-05T00:48:12.677529Z 0 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2025-01-05T00:48:12.678110Z 0 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2025-01-05T00:48:12.678643Z 0 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2025-01-05T00:48:12.679172Z 0 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2025-01-05T00:48:12.679728Z 0 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2025-01-05T00:48:12.680298Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2025-01-05T00:48:12.680867Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2025-01-05T00:48:12.681396Z 0 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2025-01-05T00:48:12.681951Z 0 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2025-01-05T00:48:12.682504Z 0 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2025-01-05T00:48:12.683032Z 0 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2025-01-05T00:48:12.683598Z 0 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2025-01-05T00:48:12.684131Z 0 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2025-01-05T00:48:12.684721Z 0 [Note] Shutting down plugin 'INNODB_METRICS'
+2025-01-05T00:48:12.685228Z 0 [Note] Shutting down plugin 'INNODB_TEMP_TABLE_INFO'
+2025-01-05T00:48:12.685801Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2025-01-05T00:48:12.686407Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2025-01-05T00:48:12.686976Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2025-01-05T00:48:12.687509Z 0 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2025-01-05T00:48:12.688104Z 0 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2025-01-05T00:48:12.688656Z 0 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2025-01-05T00:48:12.689199Z 0 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2025-01-05T00:48:12.689706Z 0 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2025-01-05T00:48:12.690226Z 0 [Note] Shutting down plugin 'INNODB_CMP'
+2025-01-05T00:48:12.690713Z 0 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2025-01-05T00:48:12.691242Z 0 [Note] Shutting down plugin 'INNODB_LOCKS'
+2025-01-05T00:48:12.691738Z 0 [Note] Shutting down plugin 'INNODB_TRX'
+2025-01-05T00:48:12.692219Z 0 [Note] Shutting down plugin 'InnoDB'
+2025-01-05T00:48:12.692744Z 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-01-05T00:48:12.693424Z 0 [Note] InnoDB: Starting shutdown...
+2025-01-05T00:48:12.807601Z 0 [Note] InnoDB: Dumping buffer pool(s) to E:\A System for Campus Event Management System\usbwebserver\mysql\data\ib_buffer_pool
+2025-01-05T00:48:12.814164Z 0 [Note] InnoDB: Buffer pool(s) dump completed at 250105  3:48:12
+2025-01-05T00:48:14.036382Z 0 [Note] InnoDB: Shutdown completed; log sequence number 1570489
+2025-01-05T00:48:14.038865Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2025-01-05T00:48:14.039551Z 0 [Note] Shutting down plugin 'MEMORY'
+2025-01-05T00:48:14.040037Z 0 [Note] Shutting down plugin 'CSV'
+2025-01-05T00:48:14.040479Z 0 [Note] Shutting down plugin 'sha256_password'
+2025-01-05T00:48:14.040999Z 0 [Note] Shutting down plugin 'mysql_native_password'
+2025-01-05T00:48:14.041665Z 0 [Note] Shutting down plugin 'binlog'
+2025-01-05T00:48:14.042315Z 0 [Note] 

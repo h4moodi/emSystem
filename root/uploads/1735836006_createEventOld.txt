@@ -1,0 +1,90 @@
+<?php
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+
+session_start();
+//var_dump($_SESSION);
+
+if (!isset($_SESSION['userId'])) {
+    die("You must be logged in to create an event.");
+}
+
+$userId = $_SESSION['userId'];
+
+$host = "localhost";
+$user = "root";
+$pass = "usbw";
+$database_in_use = "cems";
+
+$conn = new mysqli($host, $user, $pass, $database_in_use);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $eventName = $_POST['event_name'] ?? '';
+    $eventDate = $_POST['event_date'] ?? '';
+    $eventLocation = $_POST['event_location'] ?? '';
+    $eventType = $_POST['event_type'] ?? '';
+
+    if (empty($eventName) || empty($eventDate) || empty($eventLocation) || empty($eventType)) {
+        die("All required fields must be filled out!");
+    }
+
+    // Insert the main event record into the events table
+    $stmt = $conn->prepare("INSERT INTO events (organizerId, name, date, location, type) VALUES (?, ?, ?, ?, ?)");
+    if (!$stmt) {
+        die("Statement preparation failed: " . $conn->error);
+    }
+
+    $stmt->bind_param("issss", $userId, $eventName, $eventDate, $eventLocation, $eventType);
+
+    if ($stmt->execute()) {
+        $eventId = $stmt->insert_id; // Get the ID of the inserted event
+        echo "Event created successfully!";
+    } else {
+        die("Failed to create the event: " . $stmt->error);
+    }
+
+    $stmt->close();
+
+    // Handle file uploads and insert file paths into the event_files table
+    $uploadDir = 'uploads/';
+    if (!is_dir($uploadDir)) {
+        mkdir($uploadDir, 0777, true);
+    }
+
+    if (isset($_FILES['event_files'])) {
+        foreach ($_FILES['event_files']['tmp_name'] as $key => $tmpName) {
+            if ($_FILES['event_files']['error'][$key] === UPLOAD_ERR_OK) {
+                $fileName = basename($_FILES['event_files']['name'][$key]);
+                $targetFilePath = $uploadDir . time() . '_' . $fileName;
+
+                if (move_uploaded_file($tmpName, $targetFilePath)) {
+                    // Insert each file path into the event_files table
+                    $stmtFile = $conn->prepare("INSERT INTO event_files (eventId, filePath) VALUES (?, ?)");
+                    if (!$stmtFile) {
+                        die("File statement preparation failed: " . $conn->error);
+                    }
+
+                    $stmtFile->bind_param("is", $eventId, $targetFilePath);
+
+                    if (!$stmtFile->execute()) {
+                        echo "Failed to insert file path: " . $stmtFile->error;
+                    }
+
+                    $stmtFile->close();
+                } else {
+                    echo "Error uploading file: " . $fileName;
+                }
+            }
+        }
+    }
+
+    header("Location: organizer.php");
+    exit;
+}
+
+$conn->close();
+?>

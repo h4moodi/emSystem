@@ -1,0 +1,172 @@
+<?php
+session_start();
+
+// Include database connection
+include 'connect.php';
+
+// Check if the user is logged in and is an attendee
+if (!isset($_SESSION['userId']) || $_SESSION['userType'] !== 'attd') {
+    header('Location: login.php');
+    exit;
+}
+
+$userId = $_SESSION['userId'];
+
+// Handle event registration
+if (isset($_POST['register'])) {
+    $eventId = intval($_POST['eventId']);
+    $query = "INSERT INTO event_registrations (userId, eventId) VALUES (?, ?)";
+    if ($stmt = $mysqli->prepare($query)) {
+        $stmt->bind_param("ii", $userId, $eventId);
+        $stmt->execute();
+        $stmt->close();
+    }
+}
+
+// Handle event drop
+if (isset($_POST['drop'])) {
+    $eventId = intval($_POST['eventId']);
+    $query = "DELETE FROM event_registrations WHERE userId = ? AND eventId = ?";
+    if ($stmt = $mysqli->prepare($query)) {
+        $stmt->bind_param("ii", $userId, $eventId);
+        $stmt->execute();
+        $stmt->close();
+    }
+}
+
+// Fetch registered events
+$registeredEvents = [];
+$query = "SELECT e.eventId, e.name, e.date, e.location, e.type FROM events e 
+          INNER JOIN event_registrations er ON e.eventId = er.eventId 
+          WHERE er.userId = ?";
+if ($stmt = $mysqli->prepare($query)) {
+    $stmt->bind_param("i", $userId);
+    $stmt->execute();
+    $result = $stmt->get_result();
+    while ($row = $result->fetch_assoc()) {
+        $registeredEvents[] = $row;
+    }
+    $stmt->close();
+}
+
+// Fetch available events
+$availableEvents = [];
+$query = "SELECT eventId, name, date, location, type FROM events 
+          WHERE eventId NOT IN (SELECT eventId FROM event_registrations WHERE userId = ?)";
+if ($stmt = $mysqli->prepare($query)) {
+    $stmt->bind_param("i", $userId);
+    $stmt->execute();
+    $result = $stmt->get_result();
+    while ($row = $result->fetch_assoc()) {
+        $availableEvents[] = $row;
+    }
+    $stmt->close();
+}
+?>
+
+<style>
+    body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px;
+            gap: 20px;
+        }
+        .logout-container {
+            position: absolute;
+            bottom: 450px;
+            left: 90px;
+            padding: 15px;
+            border: 1px solid #d6d6d6; /* Light grey border */
+            border-radius: 8px; /* Smooth rounded corners */
+            width: 400px; /* Match the "Create Event" container width */
+            text-align: center;
+            background-color: #f9f9f9; /* Soft white-grey background */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+        }
+
+        .logout-container h3 {
+            margin: 10px 0;
+            margin-bottom: 50px;
+            color:rgb(0, 0, 0); /* Dark grey text for a clean look */
+            font-family: Arial, sans-serif; /* Consistent sans-serif font */
+        }
+
+        .logout-button {
+            background-color:rgb(186, 186, 186); /* Light grey button background */
+            color:rgb(85, 85, 85); /* Dark grey text */
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px; /* Slightly rounded corners */
+            cursor: pointer;
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+        }
+
+        .logout-button:hover {
+            background-color: #c9c9c9; /* Slightly darker grey on hover */
+        }
+</style>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendee Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .container { display: flex; justify-content: space-between; padding: 20px; }
+        .box { width: 48%; border: 1px solid #ccc; padding: 10px; border-radius: 5px; }
+        .event { margin-bottom: 10px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+        button { padding: 5px 10px; border: none; border-radius: 5px; cursor: pointer; }
+        .drop { background-color: red; color: white; }
+        .register { background-color: blue; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Registered Events -->
+        <div class="box">
+            <h2>Your Registered Events</h2>
+            <?php foreach ($registeredEvents as $event): ?>
+                <div class="event">
+                    <strong><?php echo htmlspecialchars($event['name']); ?></strong><br>
+                    <?php echo htmlspecialchars($event['date']); ?> | <?php echo htmlspecialchars($event['location']); ?> | <?php echo htmlspecialchars($event['type']); ?>
+                    <form method="post" style="display:inline;">
+                        <input type="hidden" name="eventId" value="<?php echo $event['eventId']; ?>">
+                        <button type="submit" name="drop" class="drop">Drop</button>
+                    </form>
+                </div>
+            <?php endforeach; ?>
+        </div>
+
+        <!-- Available Events -->
+        <div class="box">
+            <h2>Available Events</h2>
+            <?php foreach ($availableEvents as $event): ?>
+                <div class="event">
+                    <strong><?php echo htmlspecialchars($event['name']); ?></strong><br>
+                    <?php echo htmlspecialchars($event['date']); ?> | <?php echo htmlspecialchars($event['location']); ?> | <?php echo htmlspecialchars($event['type']); ?>
+                    <form method="post" style="display:inline;">
+                        <input type="hidden" name="eventId" value="<?php echo $event['eventId']; ?>">
+                        <button type="submit" name="register" class="register">Register</button>
+                    </form>
+                </div>
+            <?php endforeach; ?>
+        </div>
+        <div class="logout-container">
+            <h3>Welcome <?php echo htmlspecialchars($_SESSION['firstname']); ?></h3>
+            <form action="logout.php" method="POST">
+            <button type="submit" class="logout-button">LOG OUT</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

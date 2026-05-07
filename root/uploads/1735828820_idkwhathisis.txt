@@ -1,0 +1,226 @@
+<?php
+// Include database connection
+$host = "localhost";
+$user = "root";
+$pass = "usbw";
+$database_in_use = "cems";
+
+$conn = new mysqli($host, $user, $pass, $database_in_use); // Update this path if needed
+
+// Start session to get user ID (assumed session variable is `userId`)
+session_start();
+$organizerId = $_SESSION['userId']; // Ensure this matches your session variable
+
+// Fetch events from the database for the logged-in organizer
+$sql = "SELECT * FROM events WHERE organizerId = ?";
+$stmt = $conn->prepare($sql);
+$stmt->bind_param("i", $organizerId);
+$stmt->execute();
+$result = $stmt->get_result();
+
+$events = [];
+if ($result->num_rows > 0) {
+    while ($row = $result->fetch_assoc()) {
+        $events[] = $row;
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizer Dashboard</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Update with your CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        .create-event {
+            width = 35%;
+            border: 1px solid #ccc; /* Add a visible border */
+            border-radius: 5px; /* Optional: Makes the border rounded */
+            padding: 15px; /* Ensure the content inside has spacing */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Adds a subtle shadow */
+            background-color: #fff; /* Ensures a white background */
+        }
+        .your-events {
+            width: 80%;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .create-event h2,
+        .your-events h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .create-event form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .create-event form input,
+        .create-event form button {
+            width: 95%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .create-event form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .create-event form button {
+            background-color: #28a745;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .create-event form button:hover {
+            background-color: #218838;
+        }
+
+        .event-card {
+            display: flex; /* Aligns the content horizontally */
+            justify-content: space-between; /* Pushes items to the edges */
+            align-items: center; /* Centers content vertically */
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc; /* Add border for a card effect */
+            border-radius: 4px; /* Optional: Rounded corners */
+            background-color: #f9f9f9; /* Background color for the card */
+        }
+
+        .event-card .edit-button {
+            background-color: orange; /* Makes the button orange */
+            color: white; /* Ensures the text is readable */
+            border: none; /* Removes default borders */
+            border-radius: 4px; /* Adds rounded corners */
+            padding: 8px 12px; /* Adjust padding for size */
+            cursor: pointer; /* Shows a pointer on hover */
+            font-size: 14px; /* Adjust the font size */
+        }
+
+        .event-card .edit-button:hover {
+            background-color: darkorange; /* Darker orange on hover */
+        }
+        .event-card .delete-button {
+            background-color: red; /* Makes the button red */
+            color: white; /* Ensures the text is readable */
+            border: none; /* Removes default borders */
+            border-radius: 4px; /* Adds rounded corners */
+            padding: 8px 12px; /* Adjust padding for size */
+            cursor: pointer; /* Shows a pointer on hover */
+            font-size: 14px; /* Adjust the font size */
+        }
+
+        .event-card .delete-button:hover {
+            background-color: darkred; /* Darker red on hover */
+        }
+        .event-details {
+            flex-grow: 1; /* Allows details to take up most of the space */
+        }
+
+        .event-card h3 {
+            margin: 0 0 10px;
+            color: #333;
+        }
+
+        .event-card p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        .event-card button {
+            background-color:rgb(220, 159, 53);
+            color: #fff;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .event-card button:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Create Event Section -->
+        <div class="create-event">
+            <h2>Create Event</h2>
+            <form action="create_event.php" method="POST" enctype="multipart/form-data">
+                <label for="eventName">Event Name</label>
+                <input type="text" id="eventName" name="eventName" required>
+
+                <label for="eventDate">Event Date</label>
+                <input type="date" id="eventDate" name="eventDate" required>
+
+                <label for="eventLocation">Event Location</label>
+                <input type="text" id="eventLocation" name="eventLocation" required>
+
+                <label for="eventType">Event Type</label>
+                <select id="eventType" name="eventType" required>
+                    <option value="">-- Select Event Type --</option>
+                    <option value="Conference">Conference</option>
+                    <option value="Workshop">Workshop</option>
+                    <option value="Meetup">Meetup</option>
+                </select>
+
+                <label for="eventFile">Upload Files</label>
+                <input type="file" id="eventFile" name="eventFile[]" multiple>
+
+                <button type="submit">Create Event</button>
+            </form>
+        </div>
+
+        <!-- User's Events Section -->
+        <div class="your-events">
+            <h2>Your Events</h2>
+            <?php if (!empty($events)) : ?>
+                <?php foreach ($events as $event) : ?>
+                    <div class="event-card">
+                        <h3><?php echo htmlspecialchars($event['name']); ?></h3>
+                        <p>Date: <?php echo htmlspecialchars($event['date']); ?></p>
+                        <p>Location: <?php echo htmlspecialchars($event['location']); ?></p>
+                        <p>Type: <?php echo htmlspecialchars($event['type']); ?></p>
+                        <form action="edit_event.php" method="GET">
+                            <input type="hidden" name="eventId" value="<?php echo htmlspecialchars($event['eventId']); ?>">
+                            <button type="submit">Edit</button>
+                        </form>
+                        <form action="delete_event.php" method="GET">
+                            <input type="hidden" name="eventId" value="<?php echo htmlspecialchars($event['eventId']); ?>">
+                            <button type="submit">Delete</button>
+                        </form>
+                    </div>
+                <?php endforeach; ?>
+            <?php else : ?>
+                <p>No events found. Create your first event!</p>
+            <?php endif; ?>
+        </div>
+    </div>
+</body>
+</html>

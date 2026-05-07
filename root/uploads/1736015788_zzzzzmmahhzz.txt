@@ -1,0 +1,272 @@
+<?php
+session_start();
+
+// Include database connection
+include 'connect.php';
+
+// Check if the user is logged in and is an attendee
+if (!isset($_SESSION['userId']) || $_SESSION['userType'] !== 'attd') {
+    header('Location: login.php');
+    exit;
+}
+
+$userId = $_SESSION['userId'];
+
+// Handle event registration
+if (isset($_POST['register'])) {
+    $eventId = intval($_POST['eventId']);
+    $query = "INSERT INTO event_registrations (userId, eventId) VALUES (?, ?)";
+    if ($stmt = $mysqli->prepare($query)) {
+        $stmt->bind_param("ii", $userId, $eventId);
+        $stmt->execute();
+        $stmt->close();
+    }
+}
+
+// Handle event drop
+if (isset($_POST['drop'])) {
+    $eventId = intval($_POST['eventId']);
+    $query = "DELETE FROM event_registrations WHERE userId = ? AND eventId = ?";
+    if ($stmt = $mysqli->prepare($query)) {
+        $stmt->bind_param("ii", $userId, $eventId);
+        $stmt->execute();
+        $stmt->close();
+    }
+}
+
+// Fetch registered events
+$registeredEvents = [];
+$query = "SELECT e.eventId, e.name, e.date, e.location, e.type FROM events e 
+          INNER JOIN event_registrations er ON e.eventId = er.eventId 
+          WHERE er.userId = ?";
+if ($stmt = $mysqli->prepare($query)) {
+    $stmt->bind_param("i", $userId);
+    $stmt->execute();
+    $result = $stmt->get_result();
+    while ($row = $result->fetch_assoc()) {
+        $registeredEvents[] = $row;
+    }
+    $stmt->close();
+}
+
+// Fetch available events
+$availableEvents = [];
+$query = "SELECT eventId, name, date, location, type FROM events 
+          WHERE eventId NOT IN (SELECT eventId FROM event_registrations WHERE userId = ?)";
+if ($stmt = $mysqli->prepare($query)) {
+    $stmt->bind_param("i", $userId);
+    $stmt->execute();
+    $result = $stmt->get_result();
+    while ($row = $result->fetch_assoc()) {
+        $availableEvents[] = $row;
+    }
+    $stmt->close();
+}
+
+// Fetch inbox messages
+$inboxMessages = [];
+$query = "SELECT em.messageContent, e.name AS eventName 
+          FROM eventmessages em
+          JOIN events e ON em.eventId = e.eventId
+          JOIN event_registrations er ON er.eventId = e.eventId
+          WHERE er.userId = ?";
+if ($stmt = $mysqli->prepare($query)) {
+    $stmt->bind_param("i", $userId);
+    $stmt->execute();
+    $result = $stmt->get_result();
+    while ($row = $result->fetch_assoc()) {
+        $inboxMessages[] = $row;
+    }
+    $stmt->close();
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendee Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 20px;
+            gap: 20px;
+        }
+
+        .box {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .small-box {
+            flex: 0 0 calc(30% - 20px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .large-box {
+            flex: 0 0 calc(65% - 20px);
+        }
+
+        .logout-box {
+            margin-top: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .box h2 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .event, .message {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .event-details, .message-details {
+            font-size: 14px;
+            color: #555;
+            flex: 1;
+        }
+
+        .event-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .event button, .event a {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .event .drop {
+            background-color: #dc3545;
+            color: #fff;
+        }
+
+        .event .drop:hover {
+            background-color: #c82333;
+        }
+
+        .event .register {
+            background-color: #007bff;
+            color: #fff;
+        }
+
+        .event .register:hover {
+            background-color: #0056b3;
+        }
+
+        .logout-button {
+            background-color: #6c757d;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .logout-button:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Registered Events -->
+        <div class="box small-box">
+            <h2>Your Registered Events</h2>
+            <?php foreach ($registeredEvents as $event): ?>
+                <div class="event">
+                    <div class="event-details">
+                        <strong><?php echo htmlspecialchars($event['name']); ?></strong>
+                        <div>
+                            <?php echo htmlspecialchars($event['date']); ?> | <?php echo htmlspecialchars($event['location']); ?> | <?php echo htmlspecialchars($event['type']); ?>
+                        </div>
+                    </div>
+                    <form method="post" class="event-buttons">
+                        <input type="hidden" name="eventId" value="<?php echo $event['eventId']; ?>">
+                        <button type="submit" name="drop" class="drop">Drop</button>
+                        <a href="download_files.php?eventId=<?php echo $event['eventId']; ?>" class="download">Download Files</a>
+                    </form>
+                </div>
+            <?php endforeach; ?>
+
+            <div class="logout-box">
+                <h3>Welcome <?php echo htmlspecialchars($_SESSION['firstname']); ?></h3>
+                <form action="logout.php" method="POST">
+                    <button type="submit" class="logout-button">LOG OUT</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Inbox Section -->
+        <div class="box small-box">
+            <h2>Inbox</h2>
+            <?php if (!empty($inboxMessages)) : ?>
+                <?php foreach ($inboxMessages as $message): ?>
+                    <div class="message">
+                        <div class="message-details">
+                            <p><strong>Event:</strong> <?php echo htmlspecialchars($message['eventName']); ?></p>
+                            <p><strong>Message:</strong> <?php echo htmlspecialchars($message['messageContent']); ?></p>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            <?php else : ?>
+                <p>No messages found.</p>
+            <?php endif; ?>
+        </div>
+
+        <!-- Available Events -->
+        <div class="box large-box">
+            <h2>Available Events</h2>
+            <?php foreach ($availableEvents as $event): ?>
+                <div class="event">
+                    <div class="event-details">
+                        <strong><?php echo htmlspecialchars($event['name']); ?></strong>
+                        <div>
+                            <?php echo htmlspecialchars($event['date']); ?> | <?php echo htmlspecialchars($event['location']); ?> | <?php echo htmlspecialchars($event['type']); ?>
+                        </div>
+                    </div>
+                    <form method="post" class="event-buttons">
+                        <input type="hidden" name="eventId" value="<?php echo $event['eventId']; ?>">
+                        <button type="submit" name="register" class="register">Register</button>
+                        <a href="download_files.php?eventId=<?php echo $event['eventId']; ?>" class="download">Download Files</a>
+                    </form>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</body>
+</html>

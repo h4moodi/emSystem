@@ -1,0 +1,644 @@
+2026-05-04T22:53:21.677184Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-05-04T22:53:21.677536Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2026-05-04T22:53:21.678109Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2026-05-04T22:53:21.678135Z 0 [Note] C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 27800 ...
+2026-05-04T22:53:21.681662Z 0 [ERROR] Error message file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2026-05-04T22:53:21.699148Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-05-04T22:53:21.699801Z 0 [Note] InnoDB: Uses event mutexes
+2026-05-04T22:53:21.700089Z 0 [Note] InnoDB: Memory barrier is not used
+2026-05-04T22:53:21.700411Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-05-04T22:53:21.701076Z 0 [Note] InnoDB: Number of pools: 1
+2026-05-04T22:53:21.701526Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2026-05-04T22:53:21.704624Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-05-04T22:53:21.712224Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-05-04T22:53:21.755004Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2026-05-04T22:53:21.756773Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1573452
+2026-05-04T22:53:21.757277Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1573461
+2026-05-04T22:53:21.757749Z 0 [Note] InnoDB: Database was not shutdown normally!
+2026-05-04T22:53:21.758127Z 0 [Note] InnoDB: Starting crash recovery.
+2026-05-04T22:53:21.945205Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-05-04T22:53:21.945906Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-05-04T22:53:21.947131Z 0 [Note] InnoDB: Setting file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-05-04T22:53:21.956516Z 0 [Note] InnoDB: File 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2026-05-04T22:53:21.963104Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2026-05-04T22:53:21.963857Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2026-05-04T22:53:21.964637Z 0 [Note] InnoDB: Waiting for purge to start
+2026-05-04T22:53:22.026301Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1573461
+2026-05-04T22:53:22.027367Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ib_buffer_pool
+2026-05-04T22:53:22.027407Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2026-05-04T22:53:22.031112Z 0 [Note] InnoDB: Buffer pool(s) load completed at 260505  1:53:22
+2026-05-04T22:53:22.034166Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2026-05-04T22:53:22.037891Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2026-05-04T22:53:22.040230Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2026-05-04T22:53:22.041163Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2026-05-04T22:53:22.041924Z 0 [Warning] 
+2026-05-04T22:53:22.042181Z 0 [Warning] 
+2026-05-04T22:53:22.051400Z 0 [Warning] CA certificate ca.pem is self signed.
+2026-05-04T22:53:22.052165Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2026-05-04T22:53:22.056721Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2026-05-04T22:53:22.057891Z 0 [Note] IPv6 is available.
+2026-05-04T22:53:22.058885Z 0 [Note]   - '::' resolves to '::';
+2026-05-04T22:53:22.059296Z 0 [Note] Server socket created on IP: '::'.
+2026-05-04T22:53:22.061148Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2026-05-04T22:53:22.098948Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2026-05-04T22:53:22.099454Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2026-05-04T22:53:22.099951Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2026-05-04T22:53:22.100396Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2026-05-04T22:53:22.100907Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2026-05-04T22:53:22.116391Z 0 [Warning] System table 'servers' is expected to be transactional.
+2026-05-04T22:53:22.123080Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:53:22.128323Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:53:22.130611Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:53:22.132190Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2026-05-04T22:53:22.135436Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:53:22.137556Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:53:22.138984Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2026-05-04T22:53:22.139842Z 0 [Note] Failed to start slave threads for channel ''
+2026-05-04T22:53:22.143803Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T22:53:22.146865Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T22:53:22.150001Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T22:53:22.158894Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.162186Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.182769Z 0 [ERROR] 
+2026-05-04T22:53:22.187670Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2026-05-04T22:53:22.197696Z 0 [ERROR] 
+2026-05-04T22:53:22.200253Z 0 [ERROR] 
+2026-05-04T22:53:22.202770Z 0 [ERROR] 
+2026-05-04T22:53:22.204736Z 0 [ERROR] 
+2026-05-04T22:53:22.206601Z 0 [ERROR] 
+2026-05-04T22:53:22.210715Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.213659Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.220686Z 0 [ERROR] 
+2026-05-04T22:53:22.222548Z 0 [ERROR] 
+2026-05-04T22:53:22.224839Z 0 [ERROR] 
+2026-05-04T22:53:22.228283Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.231340Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.237394Z 0 [ERROR] 
+2026-05-04T22:53:22.237743Z 0 [ERROR] 
+2026-05-04T22:53:22.238021Z 0 [ERROR] 
+2026-05-04T22:53:22.238278Z 0 [ERROR] 
+2026-05-04T22:53:22.238546Z 0 [ERROR] 
+2026-05-04T22:53:22.238824Z 0 [ERROR] 
+2026-05-04T22:53:22.239107Z 0 [ERROR] 
+2026-05-04T22:53:22.239370Z 0 [ERROR] 
+2026-05-04T22:53:22.239619Z 0 [ERROR] 
+2026-05-04T22:53:22.241548Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.244076Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:53:22.255828Z 0 [ERROR] 
+2026-05-04T22:53:22.256201Z 0 [ERROR] 
+2026-05-04T22:53:22.256463Z 0 [ERROR] 
+2026-05-04T22:53:22.256709Z 0 [ERROR] 
+2026-05-04T22:53:22.257003Z 0 [ERROR] 
+2026-05-04T22:53:22.257396Z 0 [ERROR] 
+2026-05-04T22:53:22.257771Z 0 [ERROR] 
+2026-05-04T22:53:22.258141Z 0 [ERROR] 
+2026-05-04T22:53:22.258499Z 0 [ERROR] 
+2026-05-04T22:53:22.258779Z 0 [ERROR] 
+2026-05-04T22:53:22.259043Z 0 [ERROR] 
+2026-05-04T22:53:22.259297Z 0 [ERROR] 
+2026-05-04T22:53:22.259583Z 0 [ERROR] 
+2026-05-04T22:53:22.259830Z 0 [ERROR] 
+2026-05-04T22:53:22.260082Z 0 [ERROR] 
+2026-05-04T22:53:22.260335Z 0 [ERROR] 
+2026-05-04T22:53:22.260581Z 0 [ERROR] 
+2026-05-04T22:53:22.260825Z 0 [ERROR] 
+2026-05-04T22:53:22.261344Z 0 [ERROR] 
+2026-05-04T22:53:22.261691Z 0 [ERROR] 
+2026-05-04T22:53:22.261972Z 0 [ERROR] 
+2026-05-04T22:53:22.262292Z 0 [ERROR] 
+2026-05-04T22:53:22.262551Z 0 [ERROR] 
+2026-05-04T22:53:22.262841Z 0 [ERROR] 
+2026-05-04T22:53:22.263185Z 0 [ERROR] 
+2026-05-04T22:53:22.263453Z 0 [ERROR] 
+2026-05-04T22:53:22.264375Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2026-05-04T22:53:22.267859Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2026-05-04T22:53:22.273626Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2026-05-04T22:53:22.274896Z 0 [Note] 
+2026-05-04T22:54:19.304959Z 4 [Note] Unknown error 1156
+2026-05-04T22:54:19.358659Z 5 [Note] Unknown error 1156
+2026-05-04T22:54:23.964861Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-05-04T22:54:23.964948Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2026-05-04T22:54:23.965747Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2026-05-04T22:54:23.965769Z 0 [Note] C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 20196 ...
+2026-05-04T22:54:23.966419Z 0 [ERROR] Error message file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2026-05-04T22:54:23.981893Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-05-04T22:54:23.982341Z 0 [Note] InnoDB: Uses event mutexes
+2026-05-04T22:54:23.982599Z 0 [Note] InnoDB: Memory barrier is not used
+2026-05-04T22:54:23.982883Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-05-04T22:54:23.983394Z 0 [Note] InnoDB: Number of pools: 1
+2026-05-04T22:54:23.983722Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2026-05-04T22:54:23.985858Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-05-04T22:54:23.990553Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-05-04T22:54:24.026038Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2026-05-04T22:54:24.027780Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1573480
+2026-05-04T22:54:24.028428Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1573489
+2026-05-04T22:54:24.029171Z 0 [Note] InnoDB: Database was not shutdown normally!
+2026-05-04T22:54:24.029654Z 0 [Note] InnoDB: Starting crash recovery.
+2026-05-04T22:54:24.194774Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-05-04T22:54:24.195169Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-05-04T22:54:24.195782Z 0 [Note] InnoDB: Setting file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-05-04T22:54:24.222587Z 0 [Note] InnoDB: File 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2026-05-04T22:54:24.227294Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2026-05-04T22:54:24.227916Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2026-05-04T22:54:24.228630Z 0 [Note] InnoDB: Waiting for purge to start
+2026-05-04T22:54:24.279990Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1573489
+2026-05-04T22:54:24.280689Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2026-05-04T22:54:24.280941Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ib_buffer_pool
+2026-05-04T22:54:24.282146Z 0 [Note] InnoDB: Buffer pool(s) load completed at 260505  1:54:24
+2026-05-04T22:54:24.282763Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2026-05-04T22:54:24.283696Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2026-05-04T22:54:24.285365Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2026-05-04T22:54:24.285974Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2026-05-04T22:54:24.286520Z 0 [Warning] 
+2026-05-04T22:54:24.286687Z 0 [Warning] 
+2026-05-04T22:54:24.288016Z 0 [Warning] CA certificate ca.pem is self signed.
+2026-05-04T22:54:24.288459Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2026-05-04T22:54:24.289175Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2026-05-04T22:54:24.289737Z 0 [Note] IPv6 is available.
+2026-05-04T22:54:24.290009Z 0 [Note]   - '::' resolves to '::';
+2026-05-04T22:54:24.290315Z 0 [Note] Server socket created on IP: '::'.
+2026-05-04T22:54:24.292032Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2026-05-04T22:54:24.298113Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2026-05-04T22:54:24.298688Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2026-05-04T22:54:24.299160Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2026-05-04T22:54:24.299606Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2026-05-04T22:54:24.300135Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2026-05-04T22:54:24.302770Z 0 [Warning] System table 'servers' is expected to be transactional.
+2026-05-04T22:54:24.303903Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:54:24.305423Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:54:24.306867Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:54:24.308167Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2026-05-04T22:54:24.308922Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:54:24.310322Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T22:54:24.311646Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2026-05-04T22:54:24.312357Z 0 [Note] Failed to start slave threads for channel ''
+2026-05-04T22:54:24.313056Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T22:54:24.314416Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T22:54:24.315772Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T22:54:24.317521Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.318622Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.321081Z 0 [ERROR] 
+2026-05-04T22:54:24.321679Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2026-05-04T22:54:24.323433Z 0 [ERROR] 
+2026-05-04T22:54:24.323760Z 0 [ERROR] 
+2026-05-04T22:54:24.324072Z 0 [ERROR] 
+2026-05-04T22:54:24.324364Z 0 [ERROR] 
+2026-05-04T22:54:24.324682Z 0 [ERROR] 
+2026-05-04T22:54:24.325194Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.326366Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.327922Z 0 [ERROR] 
+2026-05-04T22:54:24.328330Z 0 [ERROR] 
+2026-05-04T22:54:24.328674Z 0 [ERROR] 
+2026-05-04T22:54:24.329208Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.330416Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.332063Z 0 [ERROR] 
+2026-05-04T22:54:24.332498Z 0 [ERROR] 
+2026-05-04T22:54:24.332841Z 0 [ERROR] 
+2026-05-04T22:54:24.333277Z 0 [ERROR] 
+2026-05-04T22:54:24.333560Z 0 [ERROR] 
+2026-05-04T22:54:24.333843Z 0 [ERROR] 
+2026-05-04T22:54:24.334172Z 0 [ERROR] 
+2026-05-04T22:54:24.334449Z 0 [ERROR] 
+2026-05-04T22:54:24.335005Z 0 [ERROR] 
+2026-05-04T22:54:24.335597Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.336957Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T22:54:24.339079Z 0 [ERROR] 
+2026-05-04T22:54:24.339360Z 0 [ERROR] 
+2026-05-04T22:54:24.339635Z 0 [ERROR] 
+2026-05-04T22:54:24.339913Z 0 [ERROR] 
+2026-05-04T22:54:24.340310Z 0 [ERROR] 
+2026-05-04T22:54:24.340650Z 0 [ERROR] 
+2026-05-04T22:54:24.341092Z 0 [ERROR] 
+2026-05-04T22:54:24.341529Z 0 [ERROR] 
+2026-05-04T22:54:24.341883Z 0 [ERROR] 
+2026-05-04T22:54:24.342474Z 0 [ERROR] 
+2026-05-04T22:54:24.342925Z 0 [ERROR] 
+2026-05-04T22:54:24.343359Z 0 [ERROR] 
+2026-05-04T22:54:24.343770Z 0 [ERROR] 
+2026-05-04T22:54:24.344115Z 0 [ERROR] 
+2026-05-04T22:54:24.344376Z 0 [ERROR] 
+2026-05-04T22:54:24.344640Z 0 [ERROR] 
+2026-05-04T22:54:24.344926Z 0 [ERROR] 
+2026-05-04T22:54:24.345198Z 0 [ERROR] 
+2026-05-04T22:54:24.345451Z 0 [ERROR] 
+2026-05-04T22:54:24.345716Z 0 [ERROR] 
+2026-05-04T22:54:24.345990Z 0 [ERROR] 
+2026-05-04T22:54:24.346264Z 0 [ERROR] 
+2026-05-04T22:54:24.346527Z 0 [ERROR] 
+2026-05-04T22:54:24.346789Z 0 [ERROR] 
+2026-05-04T22:54:24.347152Z 0 [ERROR] 
+2026-05-04T22:54:24.347424Z 0 [ERROR] 
+2026-05-04T22:54:24.347941Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2026-05-04T22:54:24.348712Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2026-05-04T22:54:24.349884Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2026-05-04T22:54:24.351159Z 0 [Note] 
+2026-05-04T23:00:00.654929Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-05-04T23:00:00.655000Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2026-05-04T23:00:00.656004Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2026-05-04T23:00:00.656023Z 0 [Note] C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\bin\mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 20532 ...
+2026-05-04T23:00:00.656688Z 0 [ERROR] Error message file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2026-05-04T23:00:00.674438Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-05-04T23:00:00.674932Z 0 [Note] InnoDB: Uses event mutexes
+2026-05-04T23:00:00.675205Z 0 [Note] InnoDB: Memory barrier is not used
+2026-05-04T23:00:00.675487Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-05-04T23:00:00.676005Z 0 [Note] InnoDB: Number of pools: 1
+2026-05-04T23:00:00.676345Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2026-05-04T23:00:00.678750Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-05-04T23:00:00.683593Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-05-04T23:00:00.712837Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2026-05-04T23:00:00.715754Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1573508
+2026-05-04T23:00:00.716294Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1573517
+2026-05-04T23:00:00.716792Z 0 [Note] InnoDB: Database was not shutdown normally!
+2026-05-04T23:00:00.717177Z 0 [Note] InnoDB: Starting crash recovery.
+2026-05-04T23:00:00.905573Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-05-04T23:00:00.906036Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-05-04T23:00:00.906841Z 0 [Note] InnoDB: Setting file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-05-04T23:00:00.915537Z 0 [Note] InnoDB: File 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2026-05-04T23:00:00.920346Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2026-05-04T23:00:00.920900Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2026-05-04T23:00:00.921624Z 0 [Note] InnoDB: Waiting for purge to start
+2026-05-04T23:00:00.972813Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1573517
+2026-05-04T23:00:00.973574Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2026-05-04T23:00:00.973802Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ib_buffer_pool
+2026-05-04T23:00:00.974871Z 0 [Note] InnoDB: Buffer pool(s) load completed at 260505  2:00:00
+2026-05-04T23:00:00.975688Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2026-05-04T23:00:00.976645Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2026-05-04T23:00:00.978207Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2026-05-04T23:00:00.978838Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2026-05-04T23:00:00.979419Z 0 [Warning] 
+2026-05-04T23:00:00.979590Z 0 [Warning] 
+2026-05-04T23:00:00.980941Z 0 [Warning] CA certificate ca.pem is self signed.
+2026-05-04T23:00:00.981530Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2026-05-04T23:00:00.982199Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2026-05-04T23:00:00.982802Z 0 [Note] IPv6 is available.
+2026-05-04T23:00:00.983106Z 0 [Note]   - '::' resolves to '::';
+2026-05-04T23:00:00.983452Z 0 [Note] Server socket created on IP: '::'.
+2026-05-04T23:00:00.985206Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2026-05-04T23:00:00.990456Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2026-05-04T23:00:00.990960Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2026-05-04T23:00:00.991418Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2026-05-04T23:00:00.991855Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2026-05-04T23:00:00.992353Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2026-05-04T23:00:00.994680Z 0 [Warning] System table 'servers' is expected to be transactional.
+2026-05-04T23:00:00.995710Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:00:00.997056Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:00:00.998334Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:00:00.999476Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2026-05-04T23:00:01.000136Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:00:01.001352Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:00:01.002519Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2026-05-04T23:00:01.003065Z 0 [Note] Failed to start slave threads for channel ''
+2026-05-04T23:00:01.003643Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:00:01.004860Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:00:01.006039Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:00:01.007590Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.008550Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.010567Z 0 [ERROR] 
+2026-05-04T23:00:01.011087Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2026-05-04T23:00:01.012588Z 0 [ERROR] 
+2026-05-04T23:00:01.012857Z 0 [ERROR] 
+2026-05-04T23:00:01.013137Z 0 [ERROR] 
+2026-05-04T23:00:01.013404Z 0 [ERROR] 
+2026-05-04T23:00:01.013677Z 0 [ERROR] 
+2026-05-04T23:00:01.014091Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.015049Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.016251Z 0 [ERROR] 
+2026-05-04T23:00:01.016541Z 0 [ERROR] 
+2026-05-04T23:00:01.016833Z 0 [ERROR] 
+2026-05-04T23:00:01.017251Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.018249Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.019560Z 0 [ERROR] 
+2026-05-04T23:00:01.019789Z 0 [ERROR] 
+2026-05-04T23:00:01.020138Z 0 [ERROR] 
+2026-05-04T23:00:01.020470Z 0 [ERROR] 
+2026-05-04T23:00:01.020813Z 0 [ERROR] 
+2026-05-04T23:00:01.021143Z 0 [ERROR] 
+2026-05-04T23:00:01.021478Z 0 [ERROR] 
+2026-05-04T23:00:01.021814Z 0 [ERROR] 
+2026-05-04T23:00:01.022296Z 0 [ERROR] 
+2026-05-04T23:00:01.022625Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.023526Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:00:01.025142Z 0 [ERROR] 
+2026-05-04T23:00:01.025368Z 0 [ERROR] 
+2026-05-04T23:00:01.025587Z 0 [ERROR] 
+2026-05-04T23:00:01.025801Z 0 [ERROR] 
+2026-05-04T23:00:01.026057Z 0 [ERROR] 
+2026-05-04T23:00:01.026287Z 0 [ERROR] 
+2026-05-04T23:00:01.026505Z 0 [ERROR] 
+2026-05-04T23:00:01.026718Z 0 [ERROR] 
+2026-05-04T23:00:01.026933Z 0 [ERROR] 
+2026-05-04T23:00:01.027160Z 0 [ERROR] 
+2026-05-04T23:00:01.027376Z 0 [ERROR] 
+2026-05-04T23:00:01.027593Z 0 [ERROR] 
+2026-05-04T23:00:01.027810Z 0 [ERROR] 
+2026-05-04T23:00:01.028031Z 0 [ERROR] 
+2026-05-04T23:00:01.028253Z 0 [ERROR] 
+2026-05-04T23:00:01.028468Z 0 [ERROR] 
+2026-05-04T23:00:01.028683Z 0 [ERROR] 
+2026-05-04T23:00:01.028896Z 0 [ERROR] 
+2026-05-04T23:00:01.029109Z 0 [ERROR] 
+2026-05-04T23:00:01.029330Z 0 [ERROR] 
+2026-05-04T23:00:01.029558Z 0 [ERROR] 
+2026-05-04T23:00:01.029788Z 0 [ERROR] 
+2026-05-04T23:00:01.030009Z 0 [ERROR] 
+2026-05-04T23:00:01.030223Z 0 [ERROR] 
+2026-05-04T23:00:01.030438Z 0 [ERROR] 
+2026-05-04T23:00:01.030651Z 0 [ERROR] 
+2026-05-04T23:00:01.031043Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2026-05-04T23:00:01.031681Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2026-05-04T23:00:01.032488Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2026-05-04T23:00:01.033171Z 0 [Note] 
+2026-05-04T23:03:04.387315Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-05-04T23:03:04.387395Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2026-05-04T23:03:04.388091Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2026-05-04T23:03:04.388110Z 0 [Note] C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 27136 ...
+2026-05-04T23:03:04.388613Z 0 [ERROR] Error message file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2026-05-04T23:03:04.403602Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-05-04T23:03:04.404053Z 0 [Note] InnoDB: Uses event mutexes
+2026-05-04T23:03:04.404337Z 0 [Note] InnoDB: Memory barrier is not used
+2026-05-04T23:03:04.404661Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-05-04T23:03:04.405372Z 0 [Note] InnoDB: Number of pools: 1
+2026-05-04T23:03:04.405733Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2026-05-04T23:03:04.408146Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-05-04T23:03:04.412671Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-05-04T23:03:04.448267Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2026-05-04T23:03:04.450807Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1573536
+2026-05-04T23:03:04.451276Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1573545
+2026-05-04T23:03:04.451694Z 0 [Note] InnoDB: Database was not shutdown normally!
+2026-05-04T23:03:04.452015Z 0 [Note] InnoDB: Starting crash recovery.
+2026-05-04T23:03:04.622085Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-05-04T23:03:04.622562Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-05-04T23:03:04.623725Z 0 [Note] InnoDB: Setting file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-05-04T23:03:04.639566Z 0 [Note] InnoDB: File 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2026-05-04T23:03:04.644550Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2026-05-04T23:03:04.645104Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2026-05-04T23:03:04.645769Z 0 [Note] InnoDB: Waiting for purge to start
+2026-05-04T23:03:04.704011Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1573545
+2026-05-04T23:03:04.704744Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2026-05-04T23:03:04.704846Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ib_buffer_pool
+2026-05-04T23:03:04.706492Z 0 [Note] InnoDB: Buffer pool(s) load completed at 260505  2:03:04
+2026-05-04T23:03:04.706976Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2026-05-04T23:03:04.708247Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2026-05-04T23:03:04.709857Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2026-05-04T23:03:04.710511Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2026-05-04T23:03:04.711091Z 0 [Warning] 
+2026-05-04T23:03:04.711275Z 0 [Warning] 
+2026-05-04T23:03:04.712775Z 0 [Warning] CA certificate ca.pem is self signed.
+2026-05-04T23:03:04.713546Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2026-05-04T23:03:04.714634Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2026-05-04T23:03:04.715343Z 0 [Note] IPv6 is available.
+2026-05-04T23:03:04.715637Z 0 [Note]   - '::' resolves to '::';
+2026-05-04T23:03:04.715986Z 0 [Note] Server socket created on IP: '::'.
+2026-05-04T23:03:04.717872Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2026-05-04T23:03:04.723476Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2026-05-04T23:03:04.723975Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2026-05-04T23:03:04.724432Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2026-05-04T23:03:04.724864Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2026-05-04T23:03:04.725369Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2026-05-04T23:03:04.728683Z 0 [Warning] System table 'servers' is expected to be transactional.
+2026-05-04T23:03:04.729879Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:03:04.731359Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:03:04.732800Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:03:04.734322Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2026-05-04T23:03:04.735672Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:03:04.737215Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:03:04.738538Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2026-05-04T23:03:04.739184Z 0 [Note] Failed to start slave threads for channel ''
+2026-05-04T23:03:04.740203Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:03:04.742464Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:03:04.744527Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:03:04.747256Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.749021Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.752230Z 0 [ERROR] 
+2026-05-04T23:03:04.752992Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2026-05-04T23:03:04.755588Z 0 [ERROR] 
+2026-05-04T23:03:04.755931Z 0 [ERROR] 
+2026-05-04T23:03:04.756243Z 0 [ERROR] 
+2026-05-04T23:03:04.756548Z 0 [ERROR] 
+2026-05-04T23:03:04.756846Z 0 [ERROR] 
+2026-05-04T23:03:04.757310Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.758436Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.759832Z 0 [ERROR] 
+2026-05-04T23:03:04.760158Z 0 [ERROR] 
+2026-05-04T23:03:04.760483Z 0 [ERROR] 
+2026-05-04T23:03:04.761038Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.762271Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.763777Z 0 [ERROR] 
+2026-05-04T23:03:04.764049Z 0 [ERROR] 
+2026-05-04T23:03:04.764323Z 0 [ERROR] 
+2026-05-04T23:03:04.764579Z 0 [ERROR] 
+2026-05-04T23:03:04.764834Z 0 [ERROR] 
+2026-05-04T23:03:04.765085Z 0 [ERROR] 
+2026-05-04T23:03:04.765345Z 0 [ERROR] 
+2026-05-04T23:03:04.765606Z 0 [ERROR] 
+2026-05-04T23:03:04.765863Z 0 [ERROR] 
+2026-05-04T23:03:04.766183Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.767152Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:03:04.769836Z 0 [ERROR] 
+2026-05-04T23:03:04.770109Z 0 [ERROR] 
+2026-05-04T23:03:04.770366Z 0 [ERROR] 
+2026-05-04T23:03:04.770615Z 0 [ERROR] 
+2026-05-04T23:03:04.770868Z 0 [ERROR] 
+2026-05-04T23:03:04.771138Z 0 [ERROR] 
+2026-05-04T23:03:04.771390Z 0 [ERROR] 
+2026-05-04T23:03:04.771632Z 0 [ERROR] 
+2026-05-04T23:03:04.771874Z 0 [ERROR] 
+2026-05-04T23:03:04.772119Z 0 [ERROR] 
+2026-05-04T23:03:04.772364Z 0 [ERROR] 
+2026-05-04T23:03:04.772610Z 0 [ERROR] 
+2026-05-04T23:03:04.772854Z 0 [ERROR] 
+2026-05-04T23:03:04.773103Z 0 [ERROR] 
+2026-05-04T23:03:04.773351Z 0 [ERROR] 
+2026-05-04T23:03:04.773593Z 0 [ERROR] 
+2026-05-04T23:03:04.773840Z 0 [ERROR] 
+2026-05-04T23:03:04.774083Z 0 [ERROR] 
+2026-05-04T23:03:04.774326Z 0 [ERROR] 
+2026-05-04T23:03:04.774783Z 0 [ERROR] 
+2026-05-04T23:03:04.775208Z 0 [ERROR] 
+2026-05-04T23:03:04.775647Z 0 [ERROR] 
+2026-05-04T23:03:04.776035Z 0 [ERROR] 
+2026-05-04T23:03:04.776493Z 0 [ERROR] 
+2026-05-04T23:03:04.776885Z 0 [ERROR] 
+2026-05-04T23:03:04.777266Z 0 [ERROR] 
+2026-05-04T23:03:04.778014Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2026-05-04T23:03:04.779157Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2026-05-04T23:03:04.780618Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2026-05-04T23:03:04.781843Z 0 [Note] 
+2026-05-04T23:03:22.187502Z 3 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:03:22.187990Z 3 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`users` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2026-05-04T23:03:37.384500Z 5 [Note] 
+2026-05-04T23:04:38.364907Z 14 [Note] 
+2026-05-04T23:04:38.378318Z 15 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:04:38.378898Z 15 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`events` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2026-05-04T23:04:38.384240Z 15 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:04:38.384668Z 15 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_registrations` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2026-05-04T23:04:38.390644Z 15 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:04:38.391032Z 15 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`attendance` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2026-05-04T23:04:38.397903Z 15 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:04:38.398298Z 15 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`eventmessages` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2026-05-04T23:04:48.076486Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:04:48.076938Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2026-05-04T23:04:58.835506Z 27 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:04:58.835901Z 27 [ERROR] InnoDB: Fetch of persistent statistics requested for table `cems`.`event_files` but the required system tables mysql.innodb_table_stats and mysql.innodb_index_stats are not present or have unexpected structure. Using transient stats instead.
+2026-05-04T23:05:02.299775Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:05:02.300283Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2026-05-04T23:05:24.141528Z 0 [ERROR] InnoDB: Table `mysql`.`innodb_table_stats` not found.
+2026-05-04T23:05:24.142062Z 0 [Warning] InnoDB: Recalculation of persistent statistics requested for table `cems`.`event_registrations` but the required persistent statistics storage is not present or is corrupted. Using transient stats instead.
+2026-05-04T23:11:56.869883Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-05-04T23:11:56.869947Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2026-05-04T23:11:56.870601Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2026-05-04T23:11:56.870613Z 0 [Note] C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 26368 ...
+2026-05-04T23:11:56.871128Z 0 [ERROR] Error message file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2026-05-04T23:11:56.885600Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-05-04T23:11:56.886020Z 0 [Note] InnoDB: Uses event mutexes
+2026-05-04T23:11:56.886275Z 0 [Note] InnoDB: Memory barrier is not used
+2026-05-04T23:11:56.886561Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-05-04T23:11:56.887018Z 0 [Note] InnoDB: Number of pools: 1
+2026-05-04T23:11:56.887317Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2026-05-04T23:11:56.889289Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-05-04T23:11:56.894565Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-05-04T23:11:56.914174Z 0 [ERROR] InnoDB: The innodb_system data file 'ibdata1' must be writable
+2026-05-04T23:11:56.914683Z 0 [ERROR] InnoDB: The innodb_system data file 'ibdata1' must be writable
+2026-05-04T23:11:56.915150Z 0 [ERROR] InnoDB: Plugin initialization aborted with error Generic error
+2026-05-04T23:11:57.137140Z 0 [ERROR] Plugin 'InnoDB' init function returned error.
+2026-05-04T23:11:57.137611Z 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2026-05-04T23:11:57.138048Z 0 [ERROR] Failed to initialize builtin plugins.
+2026-05-04T23:11:57.138396Z 0 [ERROR] Aborting
+
+2026-05-04T23:11:57.138619Z 0 [Note] Binlog end
+2026-05-04T23:11:57.138907Z 0 [Note] Shutting down plugin 'CSV'
+2026-05-04T23:11:57.139396Z 0 [Note] 
+2026-05-04T23:32:38.505060Z 34 [Note] 
+2026-05-04T23:34:00.976640Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-05-04T23:34:00.976706Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2026-05-04T23:34:00.977689Z 0 [ERROR] Cannot open Windows EventLog; check privileges, or start server with --log_syslog=0
+2026-05-04T23:34:00.977706Z 0 [Note] C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver/mysql/bin/mysqld_usbwv8.exe (mysqld 5.7.36) starting as process 11104 ...
+2026-05-04T23:34:00.978213Z 0 [ERROR] Error message file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\share\english\errmsg.sys' had only 886 error messages,
+                    but it should contain at least 1123 error messages.
+                    Check that the above file is the right version for                     this program!
+2026-05-04T23:34:00.992815Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-05-04T23:34:00.993231Z 0 [Note] InnoDB: Uses event mutexes
+2026-05-04T23:34:00.993494Z 0 [Note] InnoDB: Memory barrier is not used
+2026-05-04T23:34:00.993830Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-05-04T23:34:00.994336Z 0 [Note] InnoDB: Number of pools: 1
+2026-05-04T23:34:00.994659Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2026-05-04T23:34:00.996734Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-05-04T23:34:01.001447Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-05-04T23:34:01.045445Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2026-05-04T23:34:01.046921Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1577999
+2026-05-04T23:34:01.047383Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 1578008
+2026-05-04T23:34:01.047865Z 0 [Note] InnoDB: Database was not shutdown normally!
+2026-05-04T23:34:01.048241Z 0 [Note] InnoDB: Starting crash recovery.
+2026-05-04T23:34:01.229548Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-05-04T23:34:01.230019Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-05-04T23:34:01.230891Z 0 [Note] InnoDB: Setting file 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-05-04T23:34:01.250948Z 0 [Note] InnoDB: File 'C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ibtmp1' size is now 12 MB.
+2026-05-04T23:34:01.255080Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2026-05-04T23:34:01.255567Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2026-05-04T23:34:01.256170Z 0 [Note] InnoDB: Waiting for purge to start
+2026-05-04T23:34:01.312097Z 0 [Note] InnoDB: 5.7.36 started; log sequence number 1578008
+2026-05-04T23:34:01.313032Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2026-05-04T23:34:01.313111Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\moham\OneDrive\Desktop\EMSystem\usbwebserver\mysql\data\ib_buffer_pool
+2026-05-04T23:34:01.314399Z 0 [Note] InnoDB: Buffer pool(s) load completed at 260505  2:34:01
+2026-05-04T23:34:01.315307Z 0 [Warning] System table 'plugin' is expected to be transactional.
+2026-05-04T23:34:01.316198Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2026-05-04T23:34:01.317675Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2026-05-04T23:34:01.318257Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2026-05-04T23:34:01.318771Z 0 [Warning] 
+2026-05-04T23:34:01.318934Z 0 [Warning] 
+2026-05-04T23:34:01.320177Z 0 [Warning] CA certificate ca.pem is self signed.
+2026-05-04T23:34:01.320630Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2026-05-04T23:34:01.321420Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2026-05-04T23:34:01.322027Z 0 [Note] IPv6 is available.
+2026-05-04T23:34:01.322265Z 0 [Note]   - '::' resolves to '::';
+2026-05-04T23:34:01.322637Z 0 [Note] Server socket created on IP: '::'.
+2026-05-04T23:34:01.324260Z 0 [Warning] Failed to open optimizer cost constant tables
+
+2026-05-04T23:34:01.330007Z 0 [Warning] System table 'time_zone_leap_second' is expected to be transactional.
+2026-05-04T23:34:01.330542Z 0 [Warning] System table 'time_zone_name' is expected to be transactional.
+2026-05-04T23:34:01.330952Z 0 [Warning] System table 'time_zone' is expected to be transactional.
+2026-05-04T23:34:01.331340Z 0 [Warning] System table 'time_zone_transition_type' is expected to be transactional.
+2026-05-04T23:34:01.331790Z 0 [Warning] System table 'time_zone_transition' is expected to be transactional.
+2026-05-04T23:34:01.334123Z 0 [Warning] System table 'servers' is expected to be transactional.
+2026-05-04T23:34:01.335355Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:34:01.336749Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:34:01.338023Z 0 [Warning] InnoDB: Cannot open table mysql/slave_master_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:34:01.339190Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_master_info' cannot be opened.
+2026-05-04T23:34:01.339867Z 0 [Warning] InnoDB: Cannot open table mysql/slave_worker_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:34:01.341142Z 0 [Warning] InnoDB: Cannot open table mysql/slave_relay_log_info from the internal data dictionary of InnoDB though the .frm file for the table exists. Please refer to http://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html for how to resolve the issue.
+2026-05-04T23:34:01.342415Z 0 [Warning] Info table is not ready to be used. Table 'mysql.slave_relay_log_info' cannot be opened.
+2026-05-04T23:34:01.343296Z 0 [Note] Failed to start slave threads for channel ''
+2026-05-04T23:34:01.344084Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_current: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:34:01.345281Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:34:01.346460Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_history_long: expected column 'NESTING_EVENT_TYPE' at position 15 to have type enum('TRANSACTION','STATEMENT','STAGE','WAIT', found type enum('STATEMENT','STAGE','WAIT').
+2026-05-04T23:34:01.348166Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.349131Z 0 [ERROR] Incorrect definition of table performance_schema.events_waits_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.351191Z 0 [ERROR] 
+2026-05-04T23:34:01.351699Z 0 [ERROR] Incorrect definition of table performance_schema.setup_objects: expected column 'OBJECT_TYPE' at position 0 to have type enum('EVENT','FUNCTION','PROCEDURE','TABLE','TRIGGER', found type enum('TABLE').
+2026-05-04T23:34:01.353250Z 0 [ERROR] 
+2026-05-04T23:34:01.353534Z 0 [ERROR] 
+2026-05-04T23:34:01.353832Z 0 [ERROR] 
+2026-05-04T23:34:01.354096Z 0 [ERROR] 
+2026-05-04T23:34:01.354366Z 0 [ERROR] 
+2026-05-04T23:34:01.354831Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.355827Z 0 [ERROR] Incorrect definition of table performance_schema.events_stages_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.357013Z 0 [ERROR] 
+2026-05-04T23:34:01.357305Z 0 [ERROR] 
+2026-05-04T23:34:01.357592Z 0 [ERROR] 
+2026-05-04T23:34:01.358039Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_account_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.359272Z 0 [ERROR] Incorrect definition of table performance_schema.events_statements_summary_by_user_by_event_name: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.360611Z 0 [ERROR] 
+2026-05-04T23:34:01.360852Z 0 [ERROR] 
+2026-05-04T23:34:01.361070Z 0 [ERROR] 
+2026-05-04T23:34:01.361286Z 0 [ERROR] 
+2026-05-04T23:34:01.361529Z 0 [ERROR] 
+2026-05-04T23:34:01.361803Z 0 [ERROR] 
+2026-05-04T23:34:01.362027Z 0 [ERROR] 
+2026-05-04T23:34:01.362244Z 0 [ERROR] 
+2026-05-04T23:34:01.362459Z 0 [ERROR] 
+2026-05-04T23:34:01.362732Z 0 [ERROR] Incorrect definition of table performance_schema.users: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.363551Z 0 [ERROR] Incorrect definition of table performance_schema.accounts: expected column 'USER' at position 0 to have type char(32), found type char(16).
+2026-05-04T23:34:01.365001Z 0 [ERROR] 
+2026-05-04T23:34:01.365226Z 0 [ERROR] 
+2026-05-04T23:34:01.365442Z 0 [ERROR] 
+2026-05-04T23:34:01.365662Z 0 [ERROR] 
+2026-05-04T23:34:01.365886Z 0 [ERROR] 
+2026-05-04T23:34:01.366104Z 0 [ERROR] 
+2026-05-04T23:34:01.366318Z 0 [ERROR] 
+2026-05-04T23:34:01.366544Z 0 [ERROR] 
+2026-05-04T23:34:01.366761Z 0 [ERROR] 
+2026-05-04T23:34:01.366977Z 0 [ERROR] 
+2026-05-04T23:34:01.367194Z 0 [ERROR] 
+2026-05-04T23:34:01.367409Z 0 [ERROR] 
+2026-05-04T23:34:01.367660Z 0 [ERROR] 
+2026-05-04T23:34:01.367878Z 0 [ERROR] 
+2026-05-04T23:34:01.368089Z 0 [ERROR] 
+2026-05-04T23:34:01.368303Z 0 [ERROR] 
+2026-05-04T23:34:01.368554Z 0 [ERROR] 
+2026-05-04T23:34:01.368812Z 0 [ERROR] 
+2026-05-04T23:34:01.369028Z 0 [ERROR] 
+2026-05-04T23:34:01.369242Z 0 [ERROR] 
+2026-05-04T23:34:01.369462Z 0 [ERROR] 
+2026-05-04T23:34:01.369691Z 0 [ERROR] 
+2026-05-04T23:34:01.369908Z 0 [ERROR] 
+2026-05-04T23:34:01.370121Z 0 [ERROR] 
+2026-05-04T23:34:01.370334Z 0 [ERROR] 
+2026-05-04T23:34:01.370561Z 0 [ERROR] 
+2026-05-04T23:34:01.370970Z 0 [ERROR] Incorrect definition of table mysql.db: expected column 'User' at position 2 to have type char(32), found type char(16).
+2026-05-04T23:34:01.371610Z 0 [ERROR] mysql.user has no `Event_priv` column at position 28
+2026-05-04T23:34:01.372433Z 0 [ERROR] Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2026-05-04T23:34:01.373095Z 0 [Note] 
